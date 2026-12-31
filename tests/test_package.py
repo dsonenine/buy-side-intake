@@ -21,6 +21,6 @@ def test_installed_package_is_the_src_tree() -> None:
     assert (package.parent / "private" / "labels").is_dir()
 
 
-def test_taskset_loads_empty_until_fixtures_exist() -> None:
+def test_default_split_loads_train() -> None:
     taskset = BuySideIntakeTaskset(BuySideIntakeConfig())
-    assert list(taskset.load()) == []
+    assert len(list(taskset.load())) == 80

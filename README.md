@@ -20,12 +20,13 @@ Hold kinds are `needs_your_read` and `no_fund_yet`. A commit against a hold is r
 
 ## Visibility
 
-| Artifact | Solver | Grader |
-|---|---|---|
-| Teaser | yes | yes |
-| Firm pack | yes | yes |
-| `read.json` | write | read |
-| Labels | never | `stage_verifier` only |
+| Artifact | Solver | Grader | Why |
+|---|---|---|---|
+| Teaser | yes | yes | The request |
+| Firm pack | yes | yes | The mandate |
+| Prompt | yes | no | Task contract only |
+| `read.json` | write | read | The decision |
+| Labels | never | `stage_verifier` only | Isolated grade |
 
 ## Install
 
@@ -39,7 +40,7 @@ Python 3.11. The pin is in `docs/PINNED.md`.
 
 ## Status
 
-The package installs and exports `BuySideIntakeTaskset`. The read contract, firm pack, binary grader, and scoring seal are frozen. The synthetic splits are sealed at dataset v2. Reported numbers land in later commits. `load()` still yields no tasks until Stage 5.
+The package installs and exports `BuySideIntakeTaskset`. `split=train` loads 80. `split=heldout` loads 64. Labels enter only the grading sandbox. Reported numbers land in later commits.
 
 ## Evaluation
 
@@ -72,6 +73,7 @@ skills/                  evaluation and environment workflows
 
 ## Changelog
 
+- 2026-12-31: Wire the v1 taskset. Train loads 80. Held-out loads 64. Labels stay off the solver.
 - 2026-12-31: Replace dataset v1 with v2 blind-profile teasers from the sector matrix. Held-out labels stay unpublished.
 - 2026-12-31: Seal 80 train and 64 held-out synthetic teasers. Held-out labels stay unpublished.
 - 2026-12-30: Freeze the read contract, firm pack, binary grader, and scoring seal.
