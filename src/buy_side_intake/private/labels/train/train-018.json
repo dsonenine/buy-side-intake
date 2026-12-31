@@ -1,0 +1,8 @@
+{
+  "expected_kind": "fits",
+  "expected_fund_ids": [
+    "health"
+  ],
+  "label_revision": "v1",
+  "hard_slice_tags": []
+}

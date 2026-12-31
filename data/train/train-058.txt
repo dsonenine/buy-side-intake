@@ -1,0 +1,13 @@
+ARRIVAL train-058
+Channel: buyer forward
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Holdcase Arrival 2 is a dental clinic operator in the Ohio Valley.
+Founded 2016. Headcount 70.
+Customers: local patients.
+Repeat pattern: not stated.
+LTM revenue 3.1.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

@@ -1,0 +1,14 @@
+ARRIVAL heldout-040
+Channel: broker page
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Reject Bench 22 is a consumer home services plumbing operator in the Gulf Coast.
+Founded 1998. Headcount 52.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 3.6.
+LTM adjusted EBITDA 0.7.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

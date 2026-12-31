@@ -1,0 +1,14 @@
+ARRIVAL train-049
+Channel: direct intake
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 25 is a consumer home services HVAC operator in the Carolinas.
+Founded 2007. Headcount 61.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 4.4.
+LTM adjusted EBITDA 1.1.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

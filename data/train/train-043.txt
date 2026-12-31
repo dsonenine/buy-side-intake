@@ -1,0 +1,14 @@
+ARRIVAL train-043
+Channel: broker package
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Westmere Offer 19 is a project-based construction operator in the Front Range.
+Founded 2001. Headcount 55.
+Customers: general contractors.
+Repeat pattern: project pipeline only.
+LTM revenue 3.8.
+LTM adjusted EBITDA 0.9.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

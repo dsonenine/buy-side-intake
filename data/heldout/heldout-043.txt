@@ -1,0 +1,14 @@
+ARRIVAL heldout-043
+Channel: broker package
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Reject Bench 25 is a consumer retail storefront operator in the Front Range.
+Founded 2001. Headcount 55.
+Customers: walk-in shoppers.
+Repeat pattern: one-time retail tickets.
+LTM revenue 3.9.
+LTM adjusted EBITDA 0.8.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

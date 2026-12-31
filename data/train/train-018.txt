@@ -1,0 +1,15 @@
+ARRIVAL train-018
+Channel: buyer forward
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Pell Street Clinic 2 is a dental and outpatient clinic operator in the Ohio Valley.
+Founded 2006. Headcount 30.
+Customers: local patients on a recurring hygiene and treatment book.
+Repeat pattern: recall visits and continuing care plans.
+Payer mix: commercial and private-pay, no single public payer.
+LTM revenue 1.4.
+LTM adjusted EBITDA 0.4.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

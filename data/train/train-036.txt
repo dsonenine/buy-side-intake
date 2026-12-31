@@ -1,0 +1,15 @@
+ARRIVAL train-036
+Channel: broker page
+Sender: Sable & Pine Partners
+Process: signed NDA before the CIM.
+
+Westmere Offer 12 is a hospital system operator in the Inland Empire.
+Founded 1994. Headcount 48.
+Customers: inpatient admissions.
+Repeat pattern: hospital collections.
+Payer mix: single public payer.
+LTM revenue 3.1.
+LTM adjusted EBITDA 0.7.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

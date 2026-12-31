@@ -1,0 +1,14 @@
+ARRIVAL heldout-063
+Channel: broker package
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Uncovered Book 7 is a gold mine operator in the Sun Belt.
+Founded 1991. Headcount 75.
+Customers: retail guests or commodity buyers.
+Repeat pattern: unit sales or commodity offtake.
+LTM revenue 2.8.
+Claimed cash flow 0.8.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

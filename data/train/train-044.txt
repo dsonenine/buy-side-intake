@@ -1,0 +1,15 @@
+ARRIVAL train-044
+Channel: broker page
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 20 is a hospital system operator in the Inland Empire.
+Founded 2002. Headcount 56.
+Customers: inpatient admissions.
+Repeat pattern: hospital collections.
+Payer mix: single public payer.
+LTM revenue 3.9.
+LTM adjusted EBITDA 0.9.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

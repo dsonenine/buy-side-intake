@@ -1,0 +1,14 @@
+ARRIVAL train-038
+Channel: buyer forward
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Westmere Offer 14 is a staffing marketplace operator in the Great Lakes.
+Founded 1996. Headcount 50.
+Customers: gig workers and client firms.
+Repeat pattern: no repeating customer base.
+LTM revenue 3.3.
+LTM adjusted EBITDA 0.7.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

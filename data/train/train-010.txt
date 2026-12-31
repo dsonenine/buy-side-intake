@@ -1,0 +1,14 @@
+ARRIVAL train-010
+Channel: buyer forward
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Fieldnote Facilities 2 is a commercial HVAC and facilities services operator in the Ohio Valley.
+Founded 1998. Headcount 22.
+Customers: hospitals' plant rooms, schools, and light industrial sites.
+Repeat pattern: service agreements renew and pull through repair work.
+LTM revenue 6.2.
+LTM adjusted EBITDA 1.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

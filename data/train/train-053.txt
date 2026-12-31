@@ -1,0 +1,14 @@
+ARRIVAL train-053
+Channel: direct intake
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Westmere Offer 29 is a consumer home services HVAC operator in the Piedmont.
+Founded 2011. Headcount 65.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 4.8.
+LTM adjusted EBITDA 1.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

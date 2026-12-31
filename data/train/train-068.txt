@@ -1,0 +1,13 @@
+ARRIVAL train-068
+Channel: broker page
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Holdcase Arrival 12 is a dental clinic operator in the Inland Empire.
+Founded 1996. Headcount 80.
+Customers: local patients.
+Repeat pattern: not stated.
+LTM revenue 4.1.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

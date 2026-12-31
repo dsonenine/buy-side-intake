@@ -1,0 +1,14 @@
+ARRIVAL train-042
+Channel: buyer forward
+Sender: Redcedar Desk
+Process: signed NDA before the CIM.
+
+Westmere Offer 18 is a staffing marketplace operator in the Ohio Valley.
+Founded 2000. Headcount 54.
+Customers: gig workers and client firms.
+Repeat pattern: no repeating customer base.
+LTM revenue 3.7.
+LTM adjusted EBITDA 0.9.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

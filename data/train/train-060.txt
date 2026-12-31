@@ -1,0 +1,13 @@
+ARRIVAL train-060
+Channel: broker page
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Holdcase Arrival 4 is a dental clinic operator in the Inland Empire.
+Founded 1988. Headcount 72.
+Customers: local patients.
+Repeat pattern: not stated.
+LTM revenue 3.3.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

@@ -1,0 +1,15 @@
+ARRIVAL train-048
+Channel: broker page
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Westmere Offer 24 is a hospital system operator in the Gulf Coast.
+Founded 2006. Headcount 60.
+Customers: inpatient admissions.
+Repeat pattern: hospital collections.
+Payer mix: single public payer.
+LTM revenue 4.3.
+LTM adjusted EBITDA 1.1.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

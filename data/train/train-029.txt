@@ -1,0 +1,14 @@
+ARRIVAL train-029
+Channel: direct intake
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 5 is a consumer home services HVAC operator in the Piedmont.
+Founded 2017. Headcount 41.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 2.4.
+LTM adjusted EBITDA 0.4.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

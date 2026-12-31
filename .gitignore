@@ -16,3 +16,4 @@ secrets/
 *.egg-info/
 dist/
 .uv/
+src/buy_side_intake/private/labels/heldout/*.json
