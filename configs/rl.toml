@@ -1,0 +1,47 @@
+# Hosted RL. Stage 15, and only if the 10-80% gate is true.
+
+mode = "rl"
+max_steps = 50
+
+[ckpt]
+interval = 25
+keep_last = 2
+
+[model]
+name = "Qwen/Qwen3.5-9B"
+
+[deployment]
+type = "single_node"
+num_train_gpus = 1
+num_infer_gpus = 1
+gpus_per_node = 2
+
+[orchestrator]
+batch_size = 8
+
+[orchestrator.train]
+group_size = 8
+
+[orchestrator.train.sampling]
+temperature = 1.0
+top_p = 0.95
+max_completion_tokens = 1024
+
+[[orchestrator.train.source]]
+name = "buy-side-intake"
+
+[orchestrator.train.source.env.taskset]
+id = "dstape/buy-side-intake@0.1.0"
+split = "train"
+
+[orchestrator.train.source.env.agent.harness]
+id = "null"
+
+[orchestrator.train.source.env.agent.runtime]
+type = "prime"
+
+[orchestrator.train.source.env.agent.scoring]
+mode = "isolated"
+
+[renderer]
+name = "prime-qwen3"

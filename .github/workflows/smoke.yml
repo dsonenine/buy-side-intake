@@ -1,0 +1,12 @@
+name: smoke
+
+on:
+  workflow_dispatch:
+
+jobs:
+  blocked:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Smoke is Stage 8. No model token before Stage 7 is green."
+          exit 1

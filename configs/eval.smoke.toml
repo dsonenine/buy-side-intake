@@ -1,0 +1,25 @@
+# Smoke. Not a reported number. Stage 8 runs this after validate is green.
+
+model = "deepseek/deepseek-v4.1-flash"
+group_size = 1
+
+[select]
+limit = 3
+
+[sampling]
+temperature = 1.0
+top_p = 0.95
+max_completion_tokens = 1024
+
+[env.taskset]
+id = "buy-side-intake"
+split = "train"
+
+[env.agent.harness]
+id = "null"
+
+[env.agent.runtime]
+type = "docker"
+
+[env.agent.scoring]
+mode = "isolated"

@@ -27,13 +27,23 @@ Hold kinds are `needs_your_read` and `no_fund_yet`. A commit against a hold is r
 | `read.json` | write | read |
 | Labels | never | `stage_verifier` only |
 
+## Install
+
+```bash
+uv sync
+uv pip install -e .
+uv run pytest tests
+```
+
+Python 3.11. The pin is in `docs/PINNED.md`.
+
 ## Status
 
-Live pin is in [`docs/PINNED.md`](docs/PINNED.md). Dated source captures are in [`docs/sources/`](docs/sources/). The installable package, fixtures, and reported numbers land in later commits.
+The package installs and exports `BuySideIntakeTaskset`. Fixtures, grading, and reported numbers land in later commits. `load()` yields no tasks until the splits exist.
 
 ## Evaluation
 
-Commands below are the pinned path. They run after the package exists.
+Commands below are the pinned path. They run after Stage 7 is green.
 
 ```bash
 uv run vf-validate buy-side-intake --runtime.type docker -n 1 --only-setup
@@ -51,11 +61,16 @@ Gold and noop pass before any model token. Smoke is 3 tasks, 1 rollout, and is n
 README.md
 AGENTS.md
 LICENSE
-docs/PINNED.md          live pin: models, commands, SPEC corrections
-docs/sources/           dated captures of the docs this pin used
-skills/                 evaluation and environment workflows
+pyproject.toml
+src/buy_side_intake/     taskset package; labels under private/
+data/                    agent-visible teasers and firm pack
+configs/                 smoke, baseline, held-out, SFT, RL
+docs/PINNED.md           live pin
+docs/sources/            dated captures
+skills/                  evaluation and environment workflows
 ```
 
 ## Changelog
 
+- 2026-12-30: Scaffold the v1 package, layout, and install oracle.
 - 2026-12-30: Pin CLI, models, harness, runtime, sampling, and live-doc corrections. Hub owner `dstape`.

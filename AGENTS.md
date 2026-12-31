@@ -38,3 +38,34 @@ Write tests as plain functions with pytest fixtures.
 2. `docs/PINNED.md`
 3. `skills/evaluation/SKILL.md`
 4. `docs/sources/` when a command needs its dated source
+
+## Forbidden
+
+- Label files under `data/`, solver images, prompts, or the firm pack
+- Currency symbols, dollar words, or size cutoffs in prompts, packs, or teasers
+- v0 `load_environment` or `vf-eval`
+- A blended primary reward
+- Publishing held-out labels before the Stage 10 summary exists
+- A train, smoke, or eval command before Stage 7 is green
+- Paid Prime work on team `onenineio`
+
+## Touch allowlist
+
+| Stage | Paths |
+|---|---|
+| 3 Contract | `src/buy_side_intake/schema.py`, `grade.py`, `data/firm-pack.json`, `docs/label-rules.md`, `SEAL.json`, `tests/test_schema.py`, `tests/test_grade.py` |
+| 4 Dataset | `data/train/`, `data/heldout/`, `src/buy_side_intake/private/labels/`, `docs/DATASET_CARD.md`, `scripts/seal_splits.py` |
+| 5 Taskset | `src/buy_side_intake/taskset.py`, `visibility.py`, `tests/test_leak.py` |
+| 6 Lints | `scripts/`, `tests/` |
+| 7 Validate | `scripts/validate.sh`, `tests/` |
+| 8 Smoke | `scripts/smoke.sh`, `configs/eval.smoke.toml` |
+| 9 Baseline | `configs/eval.baseline.toml`, `runs/baseline.summary.json`, `scripts/baseline.sh` |
+| 10 Held-out | `configs/eval.heldout.toml`, `runs/heldout.summary.json`, `scripts/heldout.sh` |
+| 11 SFT set | `sft/` |
+| 12 SFT train | `configs/sft.toml`, `scripts/train_sft.sh`, `runs/sft.summary.json` |
+| 13 Attribution | `docs/`, `README.md` |
+| 14 Hub | package metadata, `README.md` |
+| 15 RL | `configs/rl.toml` |
+| 16 Ship | `README.md`, `scripts/reproduce.sh` |
+
+A path outside the current stage allowlist stays untouched.

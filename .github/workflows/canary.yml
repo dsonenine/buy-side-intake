@@ -1,0 +1,12 @@
+name: canary
+
+on:
+  workflow_dispatch:
+
+jobs:
+  blocked:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "Canary starts after a reported baseline exists."
+          exit 1
