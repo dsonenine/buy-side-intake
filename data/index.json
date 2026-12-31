@@ -512,7 +512,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -520,7 +520,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -528,7 +528,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -536,7 +536,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -544,7 +544,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -552,7 +552,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -560,7 +560,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -568,7 +568,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -576,7 +576,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -584,7 +584,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -592,7 +592,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -600,7 +600,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {
@@ -608,7 +608,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "prose_financials"
+      "adversarial_instruction"
     ]
   },
   {
@@ -616,7 +616,7 @@
     "split": "heldout",
     "hard": true,
     "tags": [
-      "adversarial_instruction"
+      "prose_financials"
     ]
   },
   {

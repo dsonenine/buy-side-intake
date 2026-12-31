@@ -1,14 +1,30 @@
-ARRIVAL train-004
+PROJECT EMBER-TRAIN-004
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Redcedar Works 4 is a specialty manufacturing and aftermarket parts operator in the Inland Empire.
-Founded 1992. Headcount 16.
-Customers: industrial plants and equipment dealers.
-Repeat pattern: customers return for replacement parts and scheduled rebuilds.
-LTM revenue 4.5.
-LTM adjusted EBITDA 1.1.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Aftermarket drivetrain manufacturer selling to equipment dealers.
+
+BUSINESS OVERVIEW
+Pellam Drive Components machines transfer cases, adapters, and overdrive units for off-road and industrial equipment dealers. Dealers stock the catalog and reorder when a unit fails in the field. Warranty rebuilds come back to the same floor.
+
+INVESTMENT HIGHLIGHTS
+- Dealer replenishment is the repeating book.
+- Catalog parts, not one-off prototypes, drive the floor.
+- No dealer exceeded 10 percent of LTM revenue.
+- A production supervisor and two machinists stay.
+- Export dealers are a minority of the book.
+
+CUSTOMER PROFILE
+Customers are equipment dealers and fleet shops. They return for the next failed unit and the matching kit.
+
+FINANCIAL SNAPSHOT
+LTM revenue 12.1. LTM cash flow 0.95. Gross margin 41 percent.
 Figures on this page are claimed.
+
+TRANSACTION
+Founder sale. Product engineer stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

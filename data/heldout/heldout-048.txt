@@ -1,13 +1,30 @@
-ARRIVAL heldout-048
+PROJECT ANVIL-HELDOUT-048
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Hard Slice 2 is a commercial HVAC and facilities services operator in the Gulf Coast.
-Founded 2006. Headcount 60.
-Customers: schools.
-Repeat pattern: not stated.
-LTM revenue 2.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Commercial HVAC arrival with the renewal pattern omitted.
+
+BUSINESS OVERVIEW
+Quiet Harbor Mechanical serves schools and plants. Revenue and headcount are printed. Whether agreements renew is not stated.
+
+INVESTMENT HIGHLIGHTS
+- Schools and plants are named as sites.
+- Figures claimed.
+- NDA still applies.
+- Agreement term is not printed.
+- Sender wants a fast read.
+
+CUSTOMER PROFILE
+Schools and plants. Repeat pattern not stated.
+
+FINANCIAL SNAPSHOT
+LTM revenue 2.4. Earnings omitted.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner exploring a sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

@@ -1,14 +1,30 @@
-ARRIVAL train-014
+PROJECT CORVID-TRAIN-014
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Fieldnote Facilities 6 is a commercial HVAC and facilities services operator in the Great Lakes.
-Founded 2002. Headcount 26.
-Customers: hospitals' plant rooms, schools, and light industrial sites.
-Repeat pattern: service agreements renew and pull through repair work.
-LTM revenue 6.6.
-LTM adjusted EBITDA 1.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Inspection and monitoring contractor with annual certificates for commercial buildings.
+
+BUSINESS OVERVIEW
+Ellery Fire and Life Safety inspects alarms, sprinklers, and extinguishers for property managers and plants. Certificates renew on a calendar. Deficiency repairs pull through from the same buildings.
+
+INVESTMENT HIGHLIGHTS
+- Inspection certificates renew annually.
+- Repair pull-through follows failed devices.
+- No property manager exceeded 10 percent of revenue.
+- License holder stays through transition.
+- Route density is already built.
+
+CUSTOMER PROFILE
+Customers are commercial property managers and plant safety leads. Certificates and repairs repeat.
+
+FINANCIAL SNAPSHOT
+LTM revenue 3.8. Prior-year revenue 3.5. LTM adjusted EBITDA 0.8.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. License transition planned.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

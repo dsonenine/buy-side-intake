@@ -1,14 +1,30 @@
-ARRIVAL train-012
+PROJECT ANVIL-TRAIN-012
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Redcedar Desk
-Process: signed NDA before the CIM.
 
-Fieldnote Facilities 4 is a commercial HVAC and facilities services operator in the Inland Empire.
-Founded 2000. Headcount 24.
-Customers: hospitals' plant rooms, schools, and light industrial sites.
-Repeat pattern: service agreements renew and pull through repair work.
-LTM revenue 6.4.
-LTM adjusted EBITDA 1.2.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+B2B compliance software and filing service for commercial fleets.
+
+BUSINESS OVERVIEW
+Vesper Compliance Desk sells a subscription that helps fleets record hours and keep required logs. Retention is high because the filing duty does not go away. Support sits with a small remote team.
+
+INVESTMENT HIGHLIGHTS
+- More than 300 fleet accounts. Churn claimed at 2 percent.
+- Subscription renews. Project work is incidental.
+- Buyer is the fleet operator, not a consumer.
+- Gross margin claimed at 80 percent.
+- Founder stays through a short transition.
+
+CUSTOMER PROFILE
+Customers are commercial fleet operators under a recurring subscription tied to a required filing.
+
+FINANCIAL SNAPSHOT
+LTM revenue 0.20. LTM cash flow 0.11.
 Figures on this page are claimed.
+
+TRANSACTION
+Founder sale. Remote team stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

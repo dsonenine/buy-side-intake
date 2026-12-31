@@ -1,13 +1,30 @@
-ARRIVAL train-060
+PROJECT ANVIL-TRAIN-060
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Holdcase Arrival 4 is a dental clinic operator in the Inland Empire.
-Founded 1988. Headcount 72.
-Customers: local patients.
-Repeat pattern: not stated.
-LTM revenue 3.3.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Clinic or facilities arrival with a required fact withheld.
+
+BUSINESS OVERVIEW
+Holdfast Arrival 4. A dental clinic in a mid-size market. Active patients and collections are described. Payer mix is not printed. Recall is mentioned without a hygiene count.
+
+INVESTMENT HIGHLIGHTS
+- The page prints operations and a partial book.
+- Figures that are printed remain claimed.
+- NDA is the next step for the CIM.
+- Owner involvement is described only in outline.
+- Sender asks for a fast yes or no.
+
+CUSTOMER PROFILE
+Customer type is named. Repeat pattern or payer mix is incomplete.
+
+FINANCIAL SNAPSHOT
+LTM revenue 2.7. Earnings figure withheld or incomplete.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner exploring a sale. CIM after NDA.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

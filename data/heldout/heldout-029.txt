@@ -1,14 +1,30 @@
-ARRIVAL heldout-029
+PROJECT FALLOW-HELDOUT-029
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Reject Bench 11 is a drug development laboratory operator in the Piedmont.
-Founded 2017. Headcount 41.
-Customers: research sponsors.
-Repeat pattern: grant milestones.
-LTM revenue 2.5.
-LTM adjusted EBITDA 0.5.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Drug-development assay laboratory.
+
+BUSINESS OVERVIEW
+Reject Assay 11. Sponsor milestones, not clinic collections. Held-out arrival 11.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is printed in the overview.
+- Figures are claimed.
+- NDA still gates further files.
+- No repeating B2B or clinic fact is added.
+- Owner involvement is high.
+
+CUSTOMER PROFILE
+Research sponsors.
+
+FINANCIAL SNAPSHOT
+LTM revenue 2.1. LTM cash flow 0.15.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

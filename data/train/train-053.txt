@@ -1,14 +1,30 @@
-ARRIVAL train-053
+PROJECT FALLOW-TRAIN-053
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Westmere Offer 29 is a consumer home services HVAC operator in the Piedmont.
-Founded 2011. Headcount 65.
-Customers: homeowners.
-Repeat pattern: one-off residential calls.
-LTM revenue 4.8.
-LTM adjusted EBITDA 1.2.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Walk-in kitchenware storefront.
+
+BUSINESS OVERVIEW
+Copper Kettle Retail 29. Copper Kettle Retail sells cookware from a street shop. Tickets are one-time retail purchases. There is no wholesale replenishment book. This arrival is unit 29 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Walk-in shoppers. One-time retail tickets.
+
+FINANCIAL SNAPSHOT
+LTM revenue 0.9. LTM cash flow 0.12.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

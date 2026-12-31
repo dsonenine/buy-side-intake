@@ -39,7 +39,7 @@ Python 3.11. The pin is in `docs/PINNED.md`.
 
 ## Status
 
-The package installs and exports `BuySideIntakeTaskset`. The read contract, firm pack, binary grader, and scoring seal are frozen. The synthetic splits are sealed. Reported numbers land in later commits. `load()` still yields no tasks until Stage 5.
+The package installs and exports `BuySideIntakeTaskset`. The read contract, firm pack, binary grader, and scoring seal are frozen. The synthetic splits are sealed at dataset v2. Reported numbers land in later commits. `load()` still yields no tasks until Stage 5.
 
 ## Evaluation
 
@@ -72,6 +72,7 @@ skills/                  evaluation and environment workflows
 
 ## Changelog
 
+- 2026-12-31: Replace dataset v1 with v2 blind-profile teasers from the sector matrix. Held-out labels stay unpublished.
 - 2026-12-31: Seal 80 train and 64 held-out synthetic teasers. Held-out labels stay unpublished.
 - 2026-12-30: Freeze the read contract, firm pack, binary grader, and scoring seal.
 - 2026-12-30: Scaffold the v1 package, layout, and install oracle.

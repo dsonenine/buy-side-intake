@@ -1,15 +1,30 @@
-ARRIVAL heldout-015
+PROJECT DUNLIN-HELDOUT-015
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Lumen Clinic 3 is a veterinary and outpatient clinic operator in the Sun Belt.
-Founded 2003. Headcount 27.
-Customers: companion-animal and outpatient visits.
-Repeat pattern: recall and chronic-care visits.
-Payer mix: private-pay and commercial mix.
-LTM revenue 1.7.
-LTM adjusted EBITDA 0.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Outpatient sleep clinic with commercial referrals.
+
+BUSINESS OVERVIEW
+Ibbot Sleep Clinic runs home tests and in-lab nights for referring physicians. Follow-up visits repeat. The site is not a hospital.
+
+INVESTMENT HIGHLIGHTS
+- Payer mix is commercial and private-pay.
+- Follow-up visits repeat.
+- Technologists stay.
+- Referring groups are diversified.
+- No inpatient beds.
+
+CUSTOMER PROFILE
+Patients return for titration and follow-up. Payer mix printed.
+
+FINANCIAL SNAPSHOT
+LTM collections 2.0. LTM cash flow 0.45. Payer mix printed.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

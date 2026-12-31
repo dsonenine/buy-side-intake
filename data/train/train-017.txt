@@ -1,15 +1,30 @@
-ARRIVAL train-017
+PROJECT FALLOW-TRAIN-017
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Redcedar Desk
-Process: signed NDA before the CIM.
 
-Pell Street Clinic 1 is a dental and outpatient clinic operator in the Carolinas.
-Founded 2005. Headcount 29.
-Customers: local patients on a recurring hygiene and treatment book.
-Repeat pattern: recall visits and continuing care plans.
-Payer mix: commercial and private-pay, no single public payer.
-LTM revenue 1.4.
-LTM adjusted EBITDA 0.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+General dental practice with a recall book in the Piedmont.
+
+BUSINESS OVERVIEW
+Pell Street Dental Group runs a four-day general practice. Hygiene refill is the base. Collections have been stable across three years. New-patient access has been limited by schedule, not by demand.
+
+INVESTMENT HIGHLIGHTS
+- Active patients claimed at 3000.
+- Payer mix is 60 percent insurance and 40 percent fee-for-service. No Medicaid.
+- Hygiene days refill the doctor schedule.
+- Associate coverage is limited. Owner produces most dentistry.
+- Real estate is available beside the practice.
+
+CUSTOMER PROFILE
+Patients return on a recall interval. Collections, not production, are the printed figure.
+
+FINANCIAL SNAPSHOT
+LTM collections 1.49. Normalized cash flow 0.55. Payer mix printed.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Transition support offered.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

@@ -1,15 +1,30 @@
-ARRIVAL train-024
+PROJECT ANVIL-TRAIN-024
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Pell Street Clinic 8 is a dental and outpatient clinic operator in the Gulf Coast.
-Founded 2012. Headcount 36.
-Customers: local patients on a recurring hygiene and treatment book.
-Repeat pattern: recall visits and continuing care plans.
-Payer mix: commercial and private-pay, no single public payer.
-LTM revenue 1.8.
-LTM adjusted EBITDA 0.6.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Outpatient imaging center with commercial referrals.
+
+BUSINESS OVERVIEW
+Redfern Imaging Clinic performs MRI and ultrasound for orthopedic and primary-care referrers. Repeat referrers fill the schedule. Reads are contracted. The center is not a hospital department.
+
+INVESTMENT HIGHLIGHTS
+- Payer mix is commercial and private-pay.
+- Referring groups are diversified.
+- Technologists stay.
+- Equipment leases are disclosed in the CIM.
+- No inpatient beds.
+
+CUSTOMER PROFILE
+Referrers send repeat studies. Payer mix printed.
+
+FINANCIAL SNAPSHOT
+LTM collections 4.4. LTM cash flow 0.9. Payer mix printed.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Technical director stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

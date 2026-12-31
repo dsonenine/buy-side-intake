@@ -1,13 +1,30 @@
-ARRIVAL heldout-054
+PROJECT GROUSE-HELDOUT-054
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Hard Slice 8 is a commercial HVAC and facilities services operator in the Great Lakes.
-Founded 2012. Headcount 66.
-Customers: schools.
-Repeat pattern: not stated.
-LTM revenue 2.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Facilities arrival with renewal omitted.
+
+BUSINESS OVERVIEW
+Quiet Harbor PM lists school and plant sites. Whether agreements renew is not stated.
+
+INVESTMENT HIGHLIGHTS
+- School and plant sites are listed.
+- Figures claimed.
+- Agreement term is not printed.
+- NDA still applies.
+- Further files after NDA.
+
+CUSTOMER PROFILE
+Schools and plants. Repeat pattern not stated.
+
+FINANCIAL SNAPSHOT
+LTM revenue 3.1.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

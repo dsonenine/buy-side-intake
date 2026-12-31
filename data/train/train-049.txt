@@ -1,14 +1,30 @@
-ARRIVAL train-049
+PROJECT BRAMBLE-TRAIN-049
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Westmere Offer 25 is a consumer home services HVAC operator in the Carolinas.
-Founded 2007. Headcount 61.
-Customers: homeowners.
-Repeat pattern: one-off residential calls.
-LTM revenue 4.4.
-LTM adjusted EBITDA 1.1.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Residential HVAC shop selling to homeowners.
+
+BUSINESS OVERVIEW
+Westmere Home Air 25. Westmere Home Air installs and repairs furnaces and condensers in single-family homes. Tickets are one-off calls. There is no commercial contract book. This arrival is unit 25 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Homeowners. One-off residential calls.
+
+FINANCIAL SNAPSHOT
+LTM revenue 1.4. LTM cash flow 0.32.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

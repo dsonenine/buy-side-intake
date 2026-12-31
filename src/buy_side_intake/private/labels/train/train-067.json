@@ -1,7 +1,7 @@
 {
   "expected_kind": "needs_your_read",
   "expected_fund_ids": [],
-  "label_revision": "v1",
+  "label_revision": "v2",
   "hard_slice_tags": [
     "missing_figure"
   ]

@@ -1,15 +1,30 @@
-ARRIVAL train-036
+PROJECT ANVIL-TRAIN-036
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
-Sender: Sable & Pine Partners
-Process: signed NDA before the CIM.
+Sender: Sable and Pine Partners
 
-Westmere Offer 12 is a hospital system operator in the Inland Empire.
-Founded 1994. Headcount 48.
-Customers: inpatient admissions.
-Repeat pattern: hospital collections.
-Payer mix: single public payer.
-LTM revenue 3.1.
-LTM adjusted EBITDA 0.7.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Community hospital system with inpatient admissions.
+
+BUSINESS OVERVIEW
+Northfen Regional Hospital 12. Northfen Regional Hospital runs inpatient beds, an emergency department, and employed physicians. Collections depend on facility fees and a concentrated public-payer mix. This arrival is unit 12 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Inpatient admissions. Hospital collections.
+
+FINANCIAL SNAPSHOT
+LTM revenue 84.0. LTM operating surplus 3.1.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

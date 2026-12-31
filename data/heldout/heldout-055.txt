@@ -1,14 +1,30 @@
-ARRIVAL heldout-055
+PROJECT HERON-HELDOUT-055
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Hard Slice 9 is a specialty manufacturing operator in the Sun Belt.
-Founded 2013. Headcount 67.
-Customers: equipment dealers.
-Repeat pattern: customers return for parts.
-LTM revenue 5.5.
-Buyer must apply its own size test. The figure required for that test is withheld.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Aftermarket arrival that asks for a size test and withholds earnings.
+
+BUSINESS OVERVIEW
+Quiet Harbor Size Two sells rebuilds to plants. The reader is told to apply a size test. Earnings are withheld.
+
+INVESTMENT HIGHLIGHTS
+- Buyer is asked to apply its own size test.
+- Earnings withheld.
+- Customers and repeat pattern printed.
+- Further files after NDA.
+- NDA still applies.
+
+CUSTOMER PROFILE
+Plants. Customers return for rebuilds.
+
+FINANCIAL SNAPSHOT
+LTM revenue 4.8. Earnings withheld.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

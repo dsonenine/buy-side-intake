@@ -1,15 +1,30 @@
-ARRIVAL train-022
+PROJECT KESTREL-TRAIN-022
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Redcedar Desk
-Process: signed NDA before the CIM.
 
-Pell Street Clinic 6 is a dental and outpatient clinic operator in the Great Lakes.
-Founded 2010. Headcount 34.
-Customers: local patients on a recurring hygiene and treatment book.
-Repeat pattern: recall visits and continuing care plans.
-Payer mix: commercial and private-pay, no single public payer.
-LTM revenue 1.6.
-LTM adjusted EBITDA 0.5.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Outpatient ENT clinic with commercial payer mix.
+
+BUSINESS OVERVIEW
+Sable Ridge ENT Clinic runs office visits, audiology, and in-office procedures. Referring primary-care groups send repeat patients. Surgery that needs a hospital is referred out.
+
+INVESTMENT HIGHLIGHTS
+- Payer mix is commercial and private-pay.
+- Audiology creates a repeat testing book.
+- Two physicians. One stays as medical director.
+- No hospital facility fee is billed.
+- Collections stable across two years.
+
+CUSTOMER PROFILE
+Patients return for follow-up and audiology. Payer mix printed.
+
+FINANCIAL SNAPSHOT
+LTM collections 3.2. LTM cash flow 0.7. Payer mix printed.
 Figures on this page are claimed.
+
+TRANSACTION
+Physician sale. Director stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.
