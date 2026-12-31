@@ -17,7 +17,7 @@ def digest(path: Path) -> str:
 def digest_tree(directory: Path) -> str:
     hasher = hashlib.sha256()
     for path in sorted(directory.glob("*")):
-        if path.is_file() and path.name != ".gitkeep":
+        if path.is_file() and path.suffix == ".json" and " " not in path.name:
             hasher.update(path.name.encode("utf-8"))
             hasher.update(path.read_bytes())
     return hasher.hexdigest()
@@ -31,10 +31,10 @@ def main() -> None:
         "data/index.json": digest(ROOT / "data" / "index.json"),
     }
     for split in ("train", "heldout"):
-        for path in sorted((ROOT / "data" / split).glob("*.txt")):
+        for path in sorted((ROOT / "data" / split).glob(f"{split}-[0-9][0-9][0-9].txt")):
             files[f"data/{split}/{path.name}"] = digest(path)
     train_labels = ROOT / "src" / "buy_side_intake" / "private" / "labels" / "train"
-    for path in sorted(train_labels.glob("*.json")):
+    for path in sorted(train_labels.glob("train-[0-9][0-9][0-9].json")):
         files[f"labels/train/{path.name}"] = digest(path)
     heldout_hash = digest_tree(HELDOUT_LABELS)
     seal["dataset"] = "v2"

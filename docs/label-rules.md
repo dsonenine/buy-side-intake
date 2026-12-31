@@ -27,7 +27,7 @@ Commit kinds: `fits`, `not_a_fit`. `fits` carries one or more pack fund ids. `no
 {
   "expected_kind": "fits",
   "expected_fund_ids": ["lmm"],
-  "label_revision": "v1",
+  "label_revision": "v2",
   "hard_slice_tags": []
 }
 ```

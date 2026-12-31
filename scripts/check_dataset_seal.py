@@ -37,7 +37,7 @@ def main() -> int:
     heldout = ROOT / "src" / "buy_side_intake" / "private" / "labels" / "heldout"
     if heldout.is_dir() and any(heldout.glob("*.json")):
         hasher = hashlib.sha256()
-        for path in sorted(heldout.glob("*.json")):
+        for path in sorted(heldout.glob("heldout-[0-9][0-9][0-9].json")):
             hasher.update(path.name.encode("utf-8"))
             hasher.update(path.read_bytes())
         if hasher.hexdigest() != seal["heldout_labels_sha256"]:

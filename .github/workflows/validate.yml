@@ -21,4 +21,5 @@ jobs:
       - run: uv run python scripts/check_seal.py
       - run: uv run python scripts/names_gate.py
       - run: uv run python scripts/check_dataset_seal.py
+      - run: uv run python scripts/check_dataset_v2.py
       - run: uv run pytest tests
