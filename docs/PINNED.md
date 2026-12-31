@@ -23,7 +23,7 @@ A stranger rebuilds the command line from this file. Where a live doc disagrees 
 | Personal wallet at pin | $50.00 USD, 0 billings, 2026-12-30 |
 | Team `onenine` / `onenineio` | Admin access exists. Team wallet $0.00. Unused for this repo. |
 
-Stage 0 disk log remains: 2.8 GiB before reclaim, 29 GiB after cache reclaim, 44 GiB after Claude VM bundle removal.
+Stage 0 disk log remains: 2.8 GiB before reclaim, 29 GiB after cache reclaim, 44 GiB after unused VM bundle removal.
 
 ## Models confirmed on Prime Inference, 2026-12-30
 

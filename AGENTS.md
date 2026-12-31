@@ -21,7 +21,7 @@
 
 ## Skills
 
-Skills live in `skills/` and are symlinked to `.claude/skills/` and `.agents/skills/`.
+Skills live in `skills/` and are symlinked to `.agents/skills/`.
 
 - `skills/evaluation` — validate, smoke, full eval
 - `skills/environment-build` — taskset, grader, visibility, tests
