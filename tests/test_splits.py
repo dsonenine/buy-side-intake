@@ -14,6 +14,9 @@ def test_split_counts() -> None:
     assert len(index) == 144
     hard = [row for row in index if row["split"] == "heldout" and row["hard"]]
     assert len(hard) >= 24
+    tags = {tag for row in hard for tag in row["tags"]}
+    assert {"prose_financials", "missing_figure", "size_fork", "adversarial_instruction"} <= tags
+    assert all(row["tags"] for row in hard)
 
 
 def test_heldout_mix() -> None:
