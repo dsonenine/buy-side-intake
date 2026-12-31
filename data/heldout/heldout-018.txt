@@ -1,0 +1,15 @@
+ARRIVAL heldout-018
+Channel: buyer forward
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Lumen Clinic 6 is a veterinary and outpatient clinic operator in the Ohio Valley.
+Founded 2006. Headcount 30.
+Customers: companion-animal and outpatient visits.
+Repeat pattern: recall and chronic-care visits.
+Payer mix: private-pay and commercial mix.
+LTM revenue 1.9.
+LTM adjusted EBITDA 0.5.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

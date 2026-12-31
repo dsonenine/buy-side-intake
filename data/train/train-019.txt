@@ -1,0 +1,15 @@
+ARRIVAL train-019
+Channel: broker package
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Pell Street Clinic 3 is a dental and outpatient clinic operator in the Front Range.
+Founded 2007. Headcount 31.
+Customers: local patients on a recurring hygiene and treatment book.
+Repeat pattern: recall visits and continuing care plans.
+Payer mix: commercial and private-pay, no single public payer.
+LTM revenue 1.5.
+LTM adjusted EBITDA 0.5.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

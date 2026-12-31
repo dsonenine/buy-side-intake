@@ -1,0 +1,14 @@
+ARRIVAL train-008
+Channel: broker page
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Redcedar Works 8 is a specialty manufacturing and aftermarket parts operator in the Gulf Coast.
+Founded 1996. Headcount 20.
+Customers: industrial plants and equipment dealers.
+Repeat pattern: customers return for replacement parts and scheduled rebuilds.
+LTM revenue 4.9.
+LTM adjusted EBITDA 1.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

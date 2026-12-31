@@ -1,0 +1,14 @@
+ARRIVAL train-035
+Channel: broker package
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 11 is a project-based construction operator in the Front Range.
+Founded 1993. Headcount 47.
+Customers: general contractors.
+Repeat pattern: project pipeline only.
+LTM revenue 3.0.
+LTM adjusted EBITDA 0.6.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

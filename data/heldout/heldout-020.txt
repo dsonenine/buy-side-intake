@@ -1,0 +1,14 @@
+ARRIVAL heldout-020
+Channel: broker page
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Reject Bench 2 is a consumer home services plumbing operator in the Inland Empire.
+Founded 2008. Headcount 32.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 1.6.
+LTM adjusted EBITDA 0.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

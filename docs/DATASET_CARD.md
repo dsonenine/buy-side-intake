@@ -1,14 +1,33 @@
 # Dataset card
 
-Status: unsealed. Fixtures land in Stage 4.
-
 | Field | Value |
 |---|---|
 | Name | buy-side-intake |
-| Source | Synthetic teasers and an invented firm pack |
-| Splits | 80 train, 64 held-out, 24 of held-out tagged hard |
-| Labels | Written from [`label-rules.md`](label-rules.md), then reviewed |
-| Held-out labels | Unpublished until the Stage 10 summary exists |
-| Real firms, banks, people, client documents | None |
+| Source | Synthetic teasers modeled on public cash-flow listing structure |
+| Splits | 80 train, 64 held-out |
+| Hard slice | 24 held-out teasers: prose financials, missing figure, size fork, multi-fund fork, adversarial instruction |
+| Labels | Written from [`label-rules.md`](label-rules.md) against `data/firm-pack.json` |
+| Review | Rule table applied at authorship. Disagreements go in [`label-review-log.md`](label-review-log.md) |
+| Held-out labels | Hash in `SEAL.json`. Bytes unpublished until the Stage 10 summary exists |
+| Drop list | Empty until Stage 7 |
 
-Validation method, drop list, and seal hashes are written when the splits are sealed.
+## What the teasers are
+
+Each teaser is one arrival: channel, sender, sector, region, customer, repeat pattern, claimed figures or a named hole, and an NDA path. Verticals follow the offers a cash-flow buyer actually sees: industrial and aftermarket, commercial HVAC and facilities, clinics, and uncovered books such as franchise units, metals processing, mining, and oilfield services.
+
+The public tree contains no real firm, bank, person, mailbox, or client teaser.
+
+## Held-out mix minima
+
+| Kind | Minimum |
+|---|---|
+| `not_a_fit` | 28 |
+| `fits` | 18 |
+| `needs_your_read` | 10 |
+| `no_fund_yet` | 8 |
+
+Each fund is the labeled fund on at least 3 held-out `fits` teasers.
+
+## Seal
+
+`scripts/seal_splits.py` writes SHA-256 of every public teaser, the pack, the index, and the train labels. Held-out label bytes stay out of git. `SEAL.json` stores their tree hash.

@@ -1,0 +1,14 @@
+ARRIVAL train-014
+Channel: buyer forward
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Fieldnote Facilities 6 is a commercial HVAC and facilities services operator in the Great Lakes.
+Founded 2002. Headcount 26.
+Customers: hospitals' plant rooms, schools, and light industrial sites.
+Repeat pattern: service agreements renew and pull through repair work.
+LTM revenue 6.6.
+LTM adjusted EBITDA 1.4.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

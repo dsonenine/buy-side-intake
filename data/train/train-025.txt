@@ -1,0 +1,14 @@
+ARRIVAL train-025
+Channel: direct intake
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 1 is a consumer home services HVAC operator in the Carolinas.
+Founded 2013. Headcount 37.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 2.0.
+LTM adjusted EBITDA 0.3.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

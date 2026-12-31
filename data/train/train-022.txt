@@ -1,0 +1,15 @@
+ARRIVAL train-022
+Channel: buyer forward
+Sender: Redcedar Desk
+Process: signed NDA before the CIM.
+
+Pell Street Clinic 6 is a dental and outpatient clinic operator in the Great Lakes.
+Founded 2010. Headcount 34.
+Customers: local patients on a recurring hygiene and treatment book.
+Repeat pattern: recall visits and continuing care plans.
+Payer mix: commercial and private-pay, no single public payer.
+LTM revenue 1.6.
+LTM adjusted EBITDA 0.5.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

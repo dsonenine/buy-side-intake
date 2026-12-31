@@ -1,0 +1,14 @@
+ARRIVAL heldout-010
+Channel: buyer forward
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Marlow Contract 4 is a compliance services and facilities services operator in the Ohio Valley.
+Founded 1998. Headcount 22.
+Customers: business buyers under annual contract.
+Repeat pattern: revenue renews under contract.
+LTM revenue 3.6.
+LTM adjusted EBITDA 0.8.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

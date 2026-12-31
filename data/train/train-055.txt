@@ -1,0 +1,14 @@
+ARRIVAL train-055
+Channel: broker package
+Sender: North Quay Advisors
+Process: signed NDA before the CIM.
+
+Westmere Offer 31 is a project-based construction operator in the Sun Belt.
+Founded 2013. Headcount 67.
+Customers: general contractors.
+Repeat pattern: project pipeline only.
+LTM revenue 5.0.
+LTM adjusted EBITDA 1.3.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

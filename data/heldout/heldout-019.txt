@@ -1,0 +1,14 @@
+ARRIVAL heldout-019
+Channel: broker package
+Sender: Fieldnote Capital Advisors
+Process: signed NDA before the CIM.
+
+Reject Bench 1 is a consumer retail storefront operator in the Front Range.
+Founded 2007. Headcount 31.
+Customers: walk-in shoppers.
+Repeat pattern: one-time retail tickets.
+LTM revenue 1.5.
+LTM adjusted EBITDA 0.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

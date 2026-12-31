@@ -1,0 +1,14 @@
+ARRIVAL heldout-033
+Channel: direct intake
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Reject Bench 15 is a drug development laboratory operator in the Carolinas.
+Founded 1991. Headcount 45.
+Customers: research sponsors.
+Repeat pattern: grant milestones.
+LTM revenue 2.9.
+LTM adjusted EBITDA 0.6.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

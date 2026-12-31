@@ -1,0 +1,15 @@
+ARRIVAL train-052
+Channel: broker page
+Sender: Redcedar Desk
+Process: signed NDA before the CIM.
+
+Westmere Offer 28 is a hospital system operator in the Inland Empire.
+Founded 2010. Headcount 64.
+Customers: inpatient admissions.
+Repeat pattern: hospital collections.
+Payer mix: single public payer.
+LTM revenue 4.7.
+LTM adjusted EBITDA 1.2.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

@@ -1,0 +1,14 @@
+ARRIVAL heldout-023
+Channel: broker package
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Reject Bench 5 is a consumer retail storefront operator in the Sun Belt.
+Founded 2011. Headcount 35.
+Customers: walk-in shoppers.
+Repeat pattern: one-time retail tickets.
+LTM revenue 1.9.
+LTM adjusted EBITDA 0.3.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.

@@ -1,0 +1,14 @@
+ARRIVAL heldout-028
+Channel: broker page
+Sender: Harborline Brokers
+Process: signed NDA before the CIM.
+
+Reject Bench 10 is a consumer home services plumbing operator in the Inland Empire.
+Founded 2016. Headcount 40.
+Customers: homeowners.
+Repeat pattern: one-off residential calls.
+LTM revenue 2.4.
+LTM adjusted EBITDA 0.4.
+Reason for sale: founder retirement.
+Contact path: NDA request to the listing sender.
+Figures on this page are claimed.
