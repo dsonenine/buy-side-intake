@@ -1,7 +1,6 @@
 .venv/
 __pycache__/
 *.pyc
-.python-version
 outputs/
 runs/validate/
 .env
