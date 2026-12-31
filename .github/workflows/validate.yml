@@ -16,5 +16,7 @@ jobs:
           python-version: "3.11"
       - run: uv sync --group dev
       - run: uv pip install -e .
-      - run: uv run ruff check src tests
+      - run: uv run ruff check src tests scripts
+      - run: uv run python scripts/lint_money.py data/firm-pack.json
+      - run: uv run python scripts/check_seal.py
       - run: uv run pytest tests

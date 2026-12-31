@@ -1,0 +1,7 @@
+{
+  "scoring": "v1",
+  "files": {
+    "src/buy_side_intake/schema.py": "4d3c12efb762520821c495690c848ee1f25e8ea99060e0f7cc814ee37ed4f13a",
+    "src/buy_side_intake/grade.py": "620bac1981d405118217ed6da2c429b990d5c46b4b7472573c939482048540e5"
+  }
+}

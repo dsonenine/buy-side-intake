@@ -53,7 +53,7 @@ Write tests as plain functions with pytest fixtures.
 
 | Stage | Paths |
 |---|---|
-| 3 Contract | `src/buy_side_intake/schema.py`, `grade.py`, `data/firm-pack.json`, `docs/label-rules.md`, `SEAL.json`, `tests/test_schema.py`, `tests/test_grade.py` |
+| 3 Contract | `src/buy_side_intake/schema.py`, `grade.py`, `taskset.py` (`passed` only), `data/firm-pack.json`, `docs/label-rules.md`, `docs/label-review-log.md`, `SEAL.json`, `scripts/check_seal.py`, `scripts/write_seal.py`, `scripts/lint_money.py`, `tests/test_schema.py`, `tests/test_grade.py`, `tests/test_seal.py`, `tests/test_money.py` |
 | 4 Dataset | `data/train/`, `data/heldout/`, `src/buy_side_intake/private/labels/`, `docs/DATASET_CARD.md`, `scripts/seal_splits.py` |
 | 5 Taskset | `src/buy_side_intake/taskset.py`, `visibility.py`, `tests/test_leak.py` |
 | 6 Lints | `scripts/`, `tests/` |
@@ -69,3 +69,7 @@ Write tests as plain functions with pytest fixtures.
 | 16 Ship | `README.md`, `scripts/reproduce.sh` |
 
 A path outside the current stage allowlist stays untouched.
+
+## Contract freeze
+
+`schema.py` and `grade.py` are sealed in `SEAL.json`. A scoring change after this point is `scoring-v2` and an environment version bump. Later stages add fixtures, isolation, and traces. They do not edit the v1 predicate in place.
