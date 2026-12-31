@@ -1,0 +1,22 @@
+# Held-out. Same harness, sampling, and group size as baseline. Split is the only change.
+
+model = "deepseek/deepseek-v4.1-flash"
+group_size = 8
+
+[sampling]
+temperature = 1.0
+top_p = 0.95
+max_completion_tokens = 1024
+
+[env.taskset]
+id = "buy-side-intake"
+split = "heldout"
+
+[env.agent.harness]
+id = "null"
+
+[env.agent.runtime]
+type = "prime"
+
+[env.agent.scoring]
+mode = "isolated"

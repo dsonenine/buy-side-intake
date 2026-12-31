@@ -5,7 +5,13 @@ __pycache__/
 .ruff_cache/
 outputs/
 runs/validate/
+traces/**
+!traces/readme/
+!traces/readme/.gitkeep
 .env
+.env.*
+secrets/
+*.pem
 .DS_Store
 *.egg-info/
 dist/

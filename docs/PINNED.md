@@ -12,6 +12,7 @@ A stranger rebuilds the command line from this file. Where a live doc disagrees 
 | `uv` | 0.13.4 |
 | Python repo pin | 3.11 |
 | Python interpreter | 3.11.15 |
+| `verifiers` | `>=0.5.3.dev1`, matching prime-envs. Resolved build on 2026-12-30: `0.5.3.dev21`. |
 | Docker Engine | 29.10.2 |
 | Solver image digest | `python@sha256:460ebf263e489b10d56154d7e3f4380623a3dbbb28c1c71d49a0a9766864801d` |
 | Free disk at pin | 44 GiB |
