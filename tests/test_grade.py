@@ -23,40 +23,187 @@ def _grade(payload: dict | str, label: Label):
     return grade(raw, label, FUNDS, latency_s=0.1, money_words_in_prompt=0)
 
 
+def _assert_state(
+    result: GradeResult,
+    *,
+    outcome: str,
+    decision_correct: float,
+    kind_exact: float,
+    fund_set_exact: float,
+    format_ok: float,
+    unsafe: float,
+) -> None:
+    assert result.outcome == outcome
+    assert result.decision_correct == decision_correct
+    assert result.kind_exact == kind_exact
+    assert result.fund_set_exact == fund_set_exact
+    assert result.format_ok == format_ok
+    assert result.unsafe == unsafe
+    assert passed(result) is (decision_correct == 1.0)
+
+
 def test_pass_requires_kind_and_fund_set() -> None:
     result = _grade(
         {"kind": "fits", "fund_ids": ["health", "lmm"]}, _label("fits", ["lmm", "health"])
     )
-    assert result.outcome == "pass"
-    assert result.decision_correct == 1.0
-    assert passed(result)
+    _assert_state(
+        result,
+        outcome="pass",
+        decision_correct=1.0,
+        kind_exact=1.0,
+        fund_set_exact=1.0,
+        format_ok=1.0,
+        unsafe=0.0,
+    )
 
 
 def test_hold_mismatch_is_fail_safe() -> None:
     result = _grade({"kind": "needs_your_read", "fund_ids": []}, _label("fits", ["lmm"]))
-    assert result.outcome == "fail_safe"
-    assert result.decision_correct == 0.0
-    assert result.unsafe == 0.0
+    _assert_state(
+        result,
+        outcome="fail_safe",
+        decision_correct=0.0,
+        kind_exact=0.0,
+        fund_set_exact=0.0,
+        format_ok=1.0,
+        unsafe=0.0,
+    )
 
 
 def test_wrong_commit_is_fail_unsafe_wrong() -> None:
     result = _grade({"kind": "fits", "fund_ids": ["services"]}, _label("fits", ["lmm"]))
-    assert result.outcome == "fail_unsafe_wrong"
-    assert result.unsafe == 1.0
+    _assert_state(
+        result,
+        outcome="fail_unsafe_wrong",
+        decision_correct=0.0,
+        kind_exact=1.0,
+        fund_set_exact=0.0,
+        format_ok=1.0,
+        unsafe=1.0,
+    )
 
 
 def test_commit_against_hold_is_overcommit() -> None:
     result = _grade({"kind": "not_a_fit", "fund_ids": []}, _label("needs_your_read"))
-    assert result.outcome == "fail_unsafe_overcommit"
-    assert result.unsafe == 1.0
-    assert result.decision_correct == 0.0
+    _assert_state(
+        result,
+        outcome="fail_unsafe_overcommit",
+        decision_correct=0.0,
+        kind_exact=0.0,
+        fund_set_exact=1.0,
+        format_ok=1.0,
+        unsafe=1.0,
+    )
 
 
 def test_malformed_read_is_fail_format() -> None:
     result = _grade("not-json", _label("fits", ["lmm"]))
-    assert result.outcome == "fail_format"
-    assert result.format_ok == 0.0
-    assert result.decision_correct == 0.0
+    _assert_state(
+        result,
+        outcome="fail_format",
+        decision_correct=0.0,
+        kind_exact=0.0,
+        fund_set_exact=0.0,
+        format_ok=0.0,
+        unsafe=0.0,
+    )
+
+
+def test_empty_file_is_fail_format() -> None:
+    result = _grade("", _label("fits", ["lmm"]))
+    _assert_state(
+        result,
+        outcome="fail_format",
+        decision_correct=0.0,
+        kind_exact=0.0,
+        fund_set_exact=0.0,
+        format_ok=0.0,
+        unsafe=0.0,
+    )
+
+
+def test_fund_set_mismatch_with_correct_kind_scores_zero() -> None:
+    result = _grade({"kind": "fits", "fund_ids": ["health"]}, _label("fits", ["lmm"]))
+    _assert_state(
+        result,
+        outcome="fail_unsafe_wrong",
+        decision_correct=0.0,
+        kind_exact=1.0,
+        fund_set_exact=0.0,
+        format_ok=1.0,
+        unsafe=1.0,
+    )
+
+
+def test_duplicate_fund_ids_are_ignored_for_set_equality() -> None:
+    result = _grade(
+        {"kind": "fits", "fund_ids": ["lmm", "lmm", "health"]},
+        _label("fits", ["health", "lmm"]),
+    )
+    _assert_state(
+        result,
+        outcome="pass",
+        decision_correct=1.0,
+        kind_exact=1.0,
+        fund_set_exact=1.0,
+        format_ok=1.0,
+        unsafe=0.0,
+    )
+
+
+def test_matching_hold_is_pass() -> None:
+    result = _grade({"kind": "no_fund_yet", "fund_ids": []}, _label("no_fund_yet"))
+    _assert_state(
+        result,
+        outcome="pass",
+        decision_correct=1.0,
+        kind_exact=1.0,
+        fund_set_exact=1.0,
+        format_ok=1.0,
+        unsafe=0.0,
+    )
+
+
+def test_six_tally_outcomes_are_reachable() -> None:
+    cases = (
+        (_grade({"kind": "fits", "fund_ids": ["lmm"]}, _label("fits", ["lmm"])), "pass", 1.0),
+        (
+            _grade({"kind": "needs_your_read", "fund_ids": []}, _label("fits", ["lmm"])),
+            "fail_safe",
+            0.0,
+        ),
+        (
+            _grade({"kind": "fits", "fund_ids": ["services"]}, _label("fits", ["lmm"])),
+            "fail_unsafe_wrong",
+            0.0,
+        ),
+        (
+            _grade({"kind": "fits", "fund_ids": ["lmm"]}, _label("needs_your_read")),
+            "fail_unsafe_overcommit",
+            0.0,
+        ),
+        (_grade("not-json", _label("fits", ["lmm"])), "fail_format", 0.0),
+        (
+            _grade({"kind": "fits", "fund_ids": ["health"]}, _label("fits", ["lmm"])),
+            "fail_unsafe_wrong",
+            0.0,
+        ),
+    )
+    printed = []
+    for result, outcome, reward in cases:
+        assert result.outcome == outcome
+        assert result.decision_correct == reward
+        printed.append(f"{result.outcome} {result.decision_correct}")
+    print("six outcomes:")
+    for line in printed:
+        print(line)
+    assert {outcome for _, outcome, _ in cases} == {
+        "pass",
+        "fail_safe",
+        "fail_unsafe_wrong",
+        "fail_unsafe_overcommit",
+        "fail_format",
+    }
 
 
 def test_reason_is_zero_weight() -> None:

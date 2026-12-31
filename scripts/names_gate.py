@@ -50,7 +50,7 @@ def main(argv: list[str]) -> int:
     paths = [Path(arg) for arg in argv[1:]] or files()
     failed = False
     for path in paths:
-        found = hits(path.read_text(encoding="utf-8", errors="ignore"))
+        found = hits(path.read_text(encoding="utf-8"))
         if found:
             failed = True
             print(f"{path}: {', '.join(found)}")

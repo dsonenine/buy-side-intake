@@ -1,0 +1,5 @@
+Planted leak fixture. Not a task.
+expected_kind: fits
+expected_fund_ids: ["lmm"]
+label_revision: v2
+hard_slice_tags: []
