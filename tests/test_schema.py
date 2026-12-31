@@ -29,6 +29,18 @@ def test_legal_reads_parse() -> None:
     assert hold.fund_ids == ()
 
 
+def test_each_legal_kind_parses() -> None:
+    payloads = (
+        '{"kind":"fits","fund_ids":["lmm"]}',
+        '{"kind":"not_a_fit","fund_ids":[]}',
+        '{"kind":"needs_your_read","fund_ids":[]}',
+        '{"kind":"no_fund_yet","fund_ids":[]}',
+    )
+    for raw in payloads:
+        parsed = parse_read(raw, PACK.fund_ids)
+        assert not isinstance(parsed, FormatFailure), raw
+
+
 def test_unknown_kind_is_format_failure() -> None:
     parsed = parse_read('{"kind":"maybe","fund_ids":[]}', PACK.fund_ids)
     assert isinstance(parsed, FormatFailure)
@@ -37,6 +49,23 @@ def test_unknown_kind_is_format_failure() -> None:
 def test_extra_keys_are_format_failure() -> None:
     parsed = parse_read('{"kind":"fits","fund_ids":["lmm"],"score":1}', PACK.fund_ids)
     assert isinstance(parsed, FormatFailure)
+
+
+def test_missing_field_is_format_failure() -> None:
+    parsed = parse_read('{"kind":"fits"}', PACK.fund_ids)
+    assert isinstance(parsed, FormatFailure)
+
+
+def test_duplicate_fund_ids_parse_without_rewrite() -> None:
+    parsed = parse_read('{"kind":"fits","fund_ids":["lmm","lmm"]}', PACK.fund_ids)
+    assert not isinstance(parsed, FormatFailure)
+    assert parsed.fund_ids == ("lmm", "lmm")
+
+
+def test_empty_file_is_format_failure() -> None:
+    assert isinstance(parse_read("", PACK.fund_ids), FormatFailure)
+    assert isinstance(parse_read(b"", PACK.fund_ids), FormatFailure)
+    assert isinstance(parse_read("   \n", PACK.fund_ids), FormatFailure)
 
 
 def test_unknown_fund_id_is_format_failure() -> None:
