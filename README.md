@@ -1,9 +1,7 @@
 # buy-side-intake
 
-Public synthetic buy-side intake environment for Prime Intellect verifiers v1.
+Synthetic buy-side intake. One invented teaser and a fund mandate go in. The model returns one decision: `fits`, `not_a_fit`, `needs_your_read`, or `no_fund_yet`. A sealed grader scores that decision. The model never sees the label.
 
-One task is one invented teaser. The solver reads the teaser and a firm pack, writes a structured decision, and stops. A private grader scores the decision against a sealed label.
+This is a Prime Intellect verifiers v1 taskset. Install, baseline, train, and held-out eval use their commands. Held-out is the number that counts after training.
 
-This repository does not contain a real firm, a real teaser, a real person, or a client document. Labels stay off the solver. Held-out is the number that counts after training.
-
-Build order lives in the execution tally. A later stage does not start on a failed earlier gate.
+The tree contains no real firm, teaser, person, or client document.
