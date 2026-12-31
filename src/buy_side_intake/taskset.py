@@ -18,6 +18,10 @@ class BuySideIntakeData(vf.TaskData):
 class BuySideIntakeTask(vf.Task[BuySideIntakeData]):
     NEEDS_CONTAINER = True
 
+    def passed(self, trace: vf.Trace) -> bool:
+        reward = trace.rewards.get("decision_correct")
+        return reward is not None and reward.score == 1.0
+
 
 class BuySideIntakeConfig(vf.TasksetConfig):
     split: str = "train"

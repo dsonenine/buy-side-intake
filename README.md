@@ -39,7 +39,7 @@ Python 3.11. The pin is in `docs/PINNED.md`.
 
 ## Status
 
-The package installs and exports `BuySideIntakeTaskset`. Fixtures, grading, and reported numbers land in later commits. `load()` yields no tasks until the splits exist.
+The package installs and exports `BuySideIntakeTaskset`. The read contract, firm pack, binary grader, and scoring seal are frozen. Fixtures and reported numbers land in later commits. `load()` yields no tasks until the splits exist.
 
 ## Evaluation
 
@@ -72,5 +72,6 @@ skills/                  evaluation and environment workflows
 
 ## Changelog
 
+- 2026-12-30: Freeze the read contract, firm pack, binary grader, and scoring seal.
 - 2026-12-30: Scaffold the v1 package, layout, and install oracle.
 - 2026-12-30: Pin CLI, models, harness, runtime, sampling, and live-doc corrections. Hub owner `dstape`.

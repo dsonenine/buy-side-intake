@@ -1,4 +1,53 @@
 {
-  "status": "unsealed",
-  "note": "Stage 3 writes the invented firm pack. This file is a layout placeholder and is not a task input."
+  "sponsor": {
+    "id": "wexley",
+    "name": "Wexley Harbor"
+  },
+  "funds": [
+    {
+      "id": "lmm",
+      "name": "Wexley Foundry",
+      "sectors": [
+        "industrial operators",
+        "aftermarket parts",
+        "specialty manufacturing"
+      ],
+      "hard_exclusions": [
+        "consumer retail",
+        "project-based construction",
+        "businesses without a repeating customer base"
+      ],
+      "mandate": "Wexley Foundry backs founder-owned industrial operators whose customers return for parts, service, or replenishment. The work is plant-floor and distribution, sold to other businesses. A teaser that never names the customer or the repeat-purchase pattern is incomplete."
+    },
+    {
+      "id": "services",
+      "name": "Wexley Contract",
+      "sectors": [
+        "business services",
+        "facilities services",
+        "compliance services"
+      ],
+      "hard_exclusions": [
+        "staffing marketplaces",
+        "one-off project shops",
+        "consumer home services"
+      ],
+      "mandate": "Wexley Contract backs business-to-business service firms whose revenue renews under contract. The buyer is another company. A teaser that describes only a pipeline of one-time projects is outside this fund."
+    },
+    {
+      "id": "health",
+      "name": "Wexley Clinic",
+      "sectors": [
+        "healthcare services",
+        "dental and veterinary clinics",
+        "outpatient clinics"
+      ],
+      "hard_exclusions": [
+        "drug development",
+        "hospital systems",
+        "operators whose collections depend on a single public payer"
+      ],
+      "mandate": "Wexley Clinic backs outpatient and clinic operators with a private-pay or commercial mix. Hospital systems and drug developers are outside the fund. A teaser that omits the payer mix cannot be committed."
+    }
+  ]
 }
