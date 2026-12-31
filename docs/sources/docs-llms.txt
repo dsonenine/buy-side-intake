@@ -1,0 +1,331 @@
+Source: https://docs.primeintellect.ai/llms.txt
+Read date: 2026-12-30
+Fetch: live curl on the build day
+
+# Prime Intellect Docs
+
+- [Introduction](https://docs.primeintellect.ai/introduction.md): Welcome to the Prime Intellect Documentation
+- [Platform Overview](https://docs.primeintellect.ai/platform-overview.md): How environments, training, evaluation, and inference fit together on Prime Intellect
+- [Prime Inference](https://docs.primeintellect.ai/inference/overview.md): Run models through an OpenAI-compatible API
+- [Deploy a dedicated endpoint](https://docs.primeintellect.ai/inference/dedicated-deployments.md): Deploy a catalog model on on-demand GPUs or your team's cluster, send a request, and release the GPUs.
+- [Deploy a training checkpoint](https://docs.primeintellect.ai/inference/checkpoint-deployments.md): Serve a saved training checkpoint through an OpenAI-compatible endpoint without a manual weight export.
+- [Troubleshooting](https://docs.primeintellect.ai/inference/troubleshooting.md): Resolve common Prime Inference errors
+- [Model Factory Overview](https://docs.primeintellect.ai/model-factory/overview.md): Train, evaluate, deploy and improve your own models on one platform
+- [Getting Started](https://docs.primeintellect.ai/hosted-training/getting-started.md): Launch your first on-demand Hosted Training run
+- [The Environment Model](https://docs.primeintellect.ai/hosted-training/environment-model.md): Understand environment types, rubrics, and the RL training loop
+- [End-to-End Training Run](https://docs.primeintellect.ai/hosted-training/end-to-end-run.md): Walk through a complete on-demand Hosted Training run from environment setup to results
+- [Hosted RL (Beta)](https://docs.primeintellect.ai/hosted-training/hosted-rl.md): On-demand full-parameter RL training on dedicated clusters
+- [Hosted SFT (Beta)](https://docs.primeintellect.ai/hosted-training/hosted-sft.md): Supervised fine-tuning on Hosted Training: volumes, dataset uploads, and prime train dispatch
+- [Hosted Pretraining (Beta)](https://docs.primeintellect.ai/hosted-training/hosted-pretrain.md): Pretrain a model from scratch on Hosted Training: tokenize with datatrove, put the shards on a volume, and dispatch with prime train
+- [Volumes (Beta)](https://docs.primeintellect.ai/hosted-training/volumes.md): Store datasets, custom models, and shared files for Hosted Training runs
+- [Volume capacity](https://docs.primeintellect.ai/hosted-training/volume-capacity.md): Size a volume for your datasets and custom models, and fix runs that fail with Disk quota exceeded
+- [Pause and resume runs](https://docs.primeintellect.ai/hosted-training/pause-resume.md): Release a run's GPUs at a checkpoint and continue it later, on any cluster
+- [Download checkpoints](https://docs.primeintellect.ai/hosted-training/checkpoints.md): Download a Hosted Training run's checkpoint files from the dashboard or with the Prime CLI
+- [Models](https://docs.primeintellect.ai/hosted-training/models.md): Which models you can train and which GPU types you can dispatch on
+- [Billing](https://docs.primeintellect.ai/hosted-training/billing.md): How on-demand Hosted Training runs are metered and billed
+- [Troubleshooting](https://docs.primeintellect.ai/hosted-training/troubleshooting.md): Common issues and solutions for Hosted Training
+- [Volume-hosted models](https://docs.primeintellect.ai/hosted-training/volume-models.md): Train from model weights stored on your volume instead of Hugging Face
+- [Evaluating Environments](https://docs.primeintellect.ai/tutorials-environments/evaluating.md): Guide to running evaluations with Prime CLI using Prime Inference or custom model endpoints
+- [Hosted Evaluations](https://docs.primeintellect.ai/tutorials-environments/hosted-evaluations.md): Run evaluations on the platform from the dashboard or the Prime CLI
+- [Dedicated Clusters Overview](https://docs.primeintellect.ai/model-factory/clusters.md): Managed GPU clusters for training, inference, and Slurm
+- [Cluster Monitoring](https://docs.primeintellect.ai/model-factory/monitoring.md): Watch GPU, node, and network health from the dashboard and the CLI
+- [Node Reboot](https://docs.primeintellect.ai/model-factory/node-reboot.md): Request a graceful reboot of a single node on a dedicated cluster
+- [Slurm Orchestration](https://docs.primeintellect.ai/model-factory/slurm-orchestration.md): Submit and manage distributed jobs on a dedicated cluster with Slurm
+- [Kubernetes Reservations (Closed Beta)](https://docs.primeintellect.ai/model-factory/kubernetes-reservations.md): Reserve nodes of a dedicated cluster and give your team kubectl access to them
+- [Shared LoRA Training (Retired)](https://docs.primeintellect.ai/hosted-training/shared-lora-retired.md): The shared multi-tenant LoRA training service has been retired and replaced by on-demand Hosted Training
+- [Overview](https://docs.primeintellect.ai/tutorials-environments/environments.md): Create, manage and share environments for reinforcement learning and evaluation
+- [Getting Started](https://docs.primeintellect.ai/tutorials-environments/getting-started.md): Create, manage and share environments for reinforcement learning and evaluation
+- [Create & Upload Environment](https://docs.primeintellect.ai/tutorials-environments/create.md): Learn how to create and upload environments to Prime Intellect's Environments Hub
+- [Install & Use Environment](https://docs.primeintellect.ai/tutorials-environments/install.md): Learn how to install and use environments from the Prime Intellect Environments Hub
+- [Secrets](https://docs.primeintellect.ai/tutorials-environments/secrets.md): Create and link secrets across your environments
+- [Environment Variables](https://docs.primeintellect.ai/tutorials-environments/environment-variables.md): Configure plain-text key-value pairs injected into your environment at runtime
+- [Manage Collaborators](https://docs.primeintellect.ai/tutorials-environments/manage-collaborators.md): Add collaborators to private environments on the Environments Hub.
+- [Sandboxes Overview](https://docs.primeintellect.ai/sandboxes/overview.md): What sandboxes can do, how to launch one, and what it costs
+- [Create & Manage Sandboxes](https://docs.primeintellect.ai/sandboxes/lifecycle.md): Resources, start commands, timeouts, labels, and cleanup
+- [GPU Sandboxes](https://docs.primeintellect.ai/sandboxes/gpus.md): Attach dedicated NVIDIA GPUs to sandboxes with spot or on-demand capacity
+- [Run Commands & SSH](https://docs.primeintellect.ai/sandboxes/commands.md): One-off commands, background jobs, and interactive shells
+- [Files](https://docs.primeintellect.ai/sandboxes/files.md): Move files in and out of a sandbox
+- [Environment Variables & Secrets](https://docs.primeintellect.ai/sandboxes/secrets.md): Pass configuration and credentials into a sandbox
+- [Network Isolation](https://docs.primeintellect.ai/sandboxes/network-isolation.md): Outbound internet is blocked by default; allow or deny destinations by domain or CIDR, live-updatable
+- [Private Networks](https://docs.primeintellect.ai/sandboxes/networks.md): Connect sandboxes to each other over a private, rule-controlled network
+- [Checkpoints & Forking](https://docs.primeintellect.ai/sandboxes/checkpoints.md): Save a sandbox's filesystem or memory, restore it, or branch it
+- [Pause & Resume](https://docs.primeintellect.ai/sandboxes/pause-resume.md): Stop a sandbox's compute and pick up exactly where it left off
+- [Volumes](https://docs.primeintellect.ai/sandboxes/volumes.md): Persistent named storage you can attach to sandboxes
+- [Prime Images](https://docs.primeintellect.ai/sandboxes/images.md): Build and manage custom Docker images for sandboxes
+- [Prime Tunnels](https://docs.primeintellect.ai/sandboxes/tunnel.md): Expose local services to the internet through secure reverse proxy
+- [Python SDK](https://docs.primeintellect.ai/sandboxes/sdk.md): Sync and async clients, fleets, and error handling
+- [Traces Overview](https://docs.primeintellect.ai/traces/overview.md): Store and explore evaluation, training, and agent traces
+- [Uploading traces](https://docs.primeintellect.ai/traces/uploading.md): Upload supported traces with the Python SDK or Prime CLI
+- [Pricing and settings](https://docs.primeintellect.ai/traces/pricing-and-settings.md): Understand trace pricing, workspace limits, and automatic upload controls
+- [Viewing and deleting traces](https://docs.primeintellect.ai/traces/managing-traces.md): Inspect, download, search, and delete stored traces
+- [Legacy storage retirement](https://docs.primeintellect.ai/traces/legacy-storage.md): Export existing evaluation and training samples before November 6, 2026
+- [Overview](https://docs.primeintellect.ai/verifiers/overview.md)
+- [Getting Started](https://docs.primeintellect.ai/verifiers/getting_started.md)
+- [Architecture](https://docs.primeintellect.ai/verifiers/architecture.md)
+- [Building Environments](https://docs.primeintellect.ai/verifiers/building-environments.md)
+- [Tasksets](https://docs.primeintellect.ai/verifiers/tasksets.md)
+- [Runtimes](https://docs.primeintellect.ai/verifiers/runtimes.md)
+- [Debugging](https://docs.primeintellect.ai/verifiers/debugging.md)
+- [Harnesses](https://docs.primeintellect.ai/verifiers/harnesses.md)
+- [Agent](https://docs.primeintellect.ai/verifiers/agent.md)
+- [Env](https://docs.primeintellect.ai/verifiers/env.md)
+- [Harbor](https://docs.primeintellect.ai/verifiers/harbor.md)
+- [Overview](https://docs.primeintellect.ai/prime-rl/overview.md)
+- [Configuration](https://docs.primeintellect.ai/prime-rl/configuration.md)
+- [Training](https://docs.primeintellect.ai/prime-rl/training.md)
+- [Eval](https://docs.primeintellect.ai/prime-rl/eval.md)
+- [Inference](https://docs.primeintellect.ai/prime-rl/inference.md)
+- [Scaling](https://docs.primeintellect.ai/prime-rl/scaling.md)
+- [Model Express](https://docs.primeintellect.ai/prime-rl/model-express.md)
+- [Algorithms](https://docs.primeintellect.ai/prime-rl/algorithms.md)
+- [Ipo](https://docs.primeintellect.ai/prime-rl/ipo.md)
+- [Advanced](https://docs.primeintellect.ai/prime-rl/advanced.md)
+- [Development](https://docs.primeintellect.ai/prime-rl/development.md)
+- [API Overview](https://docs.primeintellect.ai/api-reference/introduction.md)
+- [API keys](https://docs.primeintellect.ai/api-reference/api-keys.md): How to generate and use authentication keys with our API
+- [Teams](https://docs.primeintellect.ai/api-reference/teams.md): How to list teams and team members using the API
+- [Sandbox REST API](https://docs.primeintellect.ai/api-reference/sandboxes.md): Base URL, authentication, and endpoint groups for the Prime sandbox API
+- [Batch Get Checkpoints Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/batch-get-checkpoints-endpoint.md): Get up to 100 checkpoints across sandboxes, with per-ID lookup errors.
+- [List Owner Checkpoints Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/list-owner-checkpoints-endpoint.md): List the account's rootfs checkpoints across sandboxes, oldest first.
+- [Delete Owner Checkpoints Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/delete-owner-checkpoints-endpoint.md): Delete one page of the account's matching checkpoints.
+- [Get Checkpoint Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/get-checkpoint-endpoint.md): Get a checkpoint. Poll until ``state`` is DURABLE before relying on it.
+- [Delete Checkpoint Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/delete-checkpoint-endpoint.md): Stop storage billing and delete a checkpoint.
+- [List Checkpoints Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/list-checkpoints-endpoint.md): List a sandbox's checkpoints, oldest first.
+- [Create Checkpoint Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/create-checkpoint-endpoint.md): Checkpoint a running VM sandbox's filesystem.
+- [Delete Sandbox Checkpoints Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-checkpoints/delete-sandbox-checkpoints-endpoint.md): Delete every checkpoint of a sandbox, with per-checkpoint errors.
+- [List Volumes Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/list-volumes-endpoint.md): List volumes in the caller's personal scope or in a team.
+- [Create Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/create-volume-endpoint.md): Create an empty volume in the caller's personal scope or in a team.
+- [Get Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/get-volume-endpoint.md): Get a volume by name, or a public one by `<namespace>/<name>`.
+- [Delete Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/delete-volume-endpoint.md): Delete a volume and its data. Any team member can delete a team volume.
+- [Update Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/update-volume-endpoint.md): Grow a volume and/or make it public or private.
+- [Publish Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/publish-volume-endpoint.md): Publish one attached volume of a running VM sandbox as its new head.
+- [Get Volume Sync Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/get-volume-sync-endpoint.md): Read one attached volume's current sync state.
+- [Sync Volume Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-volumes/sync-volume-endpoint.md): Sync one attached volume of a running VM sandbox to its committed head.
+- [List Sandboxes](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/list-sandboxes.md): List sandboxes for user or team
+- [Create Sandbox Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/create-sandbox-endpoint.md): Create a new code sandbox
+- [Bulk Delete Sandboxes Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/bulk-delete-sandboxes-endpoint.md): Bulk delete multiple sandboxes by IDs or labels
+- [Create Sandbox Gang Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/create-sandbox-gang-endpoint.md): Create a gang of sandboxes scheduled together on one node.
+- [Batch Get Sandbox Statuses](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/batch-get-sandbox-statuses.md): Get lifecycle status for up to 100 sandboxes in one request.
+- [Batch Get Background Job Statuses](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/batch-get-background-job-statuses.md): Get completion status for up to 100 jobs across VM sandboxes.
+- [Get Gpu Availability Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-gpu-availability-endpoint.md): Whether an on-demand or spot GPU sandbox could be placed right now, per GPU type.
+- [Get Sandbox Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-endpoint.md): Get a specific sandbox by ID
+- [Delete Sandbox Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/delete-sandbox-endpoint.md): Delete a sandbox.
+- [Get Sandbox Error Context Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-error-context-endpoint.md): Get error context for a sandbox (optimized for SDK error handling flows)
+- [Get Sandbox Events Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-events-endpoint.md): Get owner-scoped lifecycle event timeline for a sandbox.
+- [Get Sandbox Egress Policy Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-egress-policy-endpoint.md): Get the desired and applied egress policy of a VM sandbox.
+- [Update Sandbox Egress Policy Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/update-sandbox-egress-policy-endpoint.md): Replace the egress policy of a running or paused VM sandbox.
+- [Update Sandbox Timeout Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/update-sandbox-timeout-endpoint.md): Set the lifetime of a pending, running, or paused VM sandbox.
+- [Pause Sandbox Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/pause-sandbox-endpoint.md): Pause a running VM sandbox, keeping its memory and disk on its node.
+- [Resume Sandbox Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/resume-sandbox-endpoint.md): Resume a paused VM sandbox with its current egress policy.
+- [Get Sandbox Logs Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-logs-endpoint.md): Get sandbox logs
+- [Get Sandbox Auth Token](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/get-sandbox-auth-token.md): Get a token for direct sandbox access.
+- [Create Ssh Session Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/create-ssh-session-endpoint.md): Create an ephemeral SSH session for a sandbox.
+- [Close Ssh Session Endpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox/close-ssh-session-endpoint.md): Close an SSH session.
+- [List Networks](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/list-networks.md): List the caller's personal networks, or a team's networks.
+- [Create Network](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/create-network.md): Create a network with ``rules``. Without them, no member may reach another until ``PUT /rules`` allows it.
+- [Get Network](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/get-network.md): Return a network with its rules and members.
+- [Delete Network](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/delete-network.md): Delete a network; its members stop reaching each other through it.
+- [Replace Rules](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/replace-rules.md): Replace the network's rules. Rules are directed and allow-only: a member may start a connection when any rule matches its tags, the peer's tags, and the port.
+- [Put Member](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/put-member.md): Add a running VM sandbox to the network, or replace its tags. Members reach each other at ``<sandbox-id>.sandbox.internal``.
+- [Remove Member](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/remove-member.md): Remove a sandbox from the network.
+- [Pause Network](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/pause-network.md): Pause every member of the network together. Members' resumes are held back until every pause has finished, so the pause checkpoints form a consistent cut.
+- [Resume Network](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/resume-network.md): Resume every paused member of the network from one network checkpoint.
+- [List Network Checkpoints](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/list-network-checkpoints.md): List network checkpoints for a network, newest first.
+- [Get Network Checkpoint](https://docs.primeintellect.ai/api-reference/sandboxes/sandbox-networks/get-network-checkpoint.md): Return one network checkpoint with its derived status and member states.
+- [Inference deployments API](https://docs.primeintellect.ai/api-reference/inference-deployments.md): Create and manage dedicated inference deployments of catalog models and training checkpoints.
+- [Models API](https://docs.primeintellect.ai/api-reference/inference-models.md): List available inference models and inspect their metadata
+- [Chat Completions API](https://docs.primeintellect.ai/api-reference/inference-chat-completions.md): Generate responses with Prime Inference models
+- [Evaluations API](https://docs.primeintellect.ai/api-reference/inference-evaluations.md): Score, classify, and answer yes/no questions with evaluation models such as Clef
+- [Rerank API](https://docs.primeintellect.ai/api-reference/inference-rerank.md): Order documents by their relevance to a query
+- [Classify API](https://docs.primeintellect.ai/api-reference/inference-classify.md): Score prompts you format yourself with the Qwen3 reranker
+- [Transcriptions API](https://docs.primeintellect.ai/api-reference/inference-transcriptions.md): Turn speech into text, with segment and word timestamps
+- [List traces](https://docs.primeintellect.ai/api-reference/traces/traces/list-traces.md): Trace summaries for the authenticated owner, newest first by default.
+- [Delete a run's traces](https://docs.primeintellect.ai/api-reference/traces/traces/delete-a-runs-traces.md): Delete every trace in a run. `run_id` is required.
+- [Get a trace](https://docs.primeintellect.ai/api-reference/traces/traces/get-a-trace.md): A trace's summary, or with `raw=true` the stored trace document as uploaded, with recognized credentials replaced by `<REDACTED BY PRIME TRACES>`.
+- [Delete a trace](https://docs.primeintellect.ai/api-reference/traces/traces/delete-a-trace.md): Delete every stored copy of a trace.
+- [Get a trace's metadata](https://docs.primeintellect.ai/api-reference/traces/traces/get-a-traces-metadata.md): A trace's document-level fields without its nodes or calls: `info`, per-key `rewards`, `metrics`, `timing`, agent and task identity, completion flags, the episode's rollout group, and token usage summed over every model call.
+- [List trace nodes](https://docs.primeintellect.ai/api-reference/traces/traces/list-trace-nodes.md): A trace's message nodes in step order, without downloading the whole trace. Use this to render a trace page by page.
+- [List trace model calls](https://docs.primeintellect.ai/api-reference/traces/traces/list-trace-model-calls.md): A trace's model calls in order, for timelines: spans, models and finish reasons.
+- [Get a trace's timeline](https://docs.primeintellect.ai/api-reference/traces/traces/get-a-traces-timeline.md): Everything a timeline needs in one request: every node's position, parent, timestamp, role, trainability and tool-call ids and names, every model call with its token usage, the trace's activity counts, and its lifecycle: phase timing, outcome flags, stop condition, error count and agent. Message con…
+- [Upload traces](https://docs.primeintellect.ai/api-reference/traces/ingestion/upload-traces.md): Upload traces as a `multipart/form-data` request with two parts:
+- [List episodes](https://docs.primeintellect.ai/api-reference/traces/episodes/list-episodes.md): Episode summaries for the authenticated owner, newest first. Cursor-paginated like the trace list. `upload_id` is the ID in an upload receipt, so it returns the episodes one upload stored.
+- [Get an episode](https://docs.primeintellect.ai/api-reference/traces/episodes/get-an-episode.md): An episode's own fields plus totals computed from its traces: tokens, agent time, participating agents and whether any trace failed.
+- [List episode traces](https://docs.primeintellect.ai/api-reference/traces/episodes/list-episode-traces.md): Summaries of the traces in an episode, cursor-paginated.
+- [List runs](https://docs.primeintellect.ai/api-reference/traces/runs/list-runs.md): Runs for the authenticated owner, with totals over their traces: trace and episode counts, average reward, step range, and the environments and models used. Cursor-paginated.
+- [Get a run](https://docs.primeintellect.ai/api-reference/traces/runs/get-a-run.md): One run's totals over its traces, plus per-value trace counts (`facets`) for the trace listing's filters. A run with no traces returns `404`.
+- [List run steps](https://docs.primeintellect.ai/api-reference/traces/runs/list-run-steps.md): The distinct `run_step` values recorded in a run, with each step's trace count, episode count and average reward.
+- [Search a run](https://docs.primeintellect.ai/api-reference/traces/runs/search-a-run.md): Case-sensitive literal search over the content of a run's traces. The query needs at least three characters.
+- [Billing line items last billed in a date range](https://docs.primeintellect.ai/api-reference/billing/billing-line-items-last-billed-in-a-date-range.md): Return the caller's (or their team's) billing rows whose last billing falls in [start, end), oldest first.
+- [Token usage and cost for a single RFT run](https://docs.primeintellect.ai/api-reference/billing/token-usage-and-cost-for-a-single-rft-run.md): Return the running token + cost totals for one RFT run.
+- [Wallet balance + most recent billing rows](https://docs.primeintellect.ai/api-reference/billing/wallet-balance-+-most-recent-billing-rows.md): Return the wallet's current balance and most recent billing rows.
+- [List the Kubernetes reservations you can log in to](https://docs.primeintellect.ai/api-reference/clusters/list-the-kubernetes-reservations-you-can-log-in-to.md): The caller's own live cluster access grants, grouped by cluster, for `prime factory k8s list`. Looked up by the token's user only; never another user's or another team's grants, and no CA or credential.
+- [Mint a short-lived Kubernetes credential for a granted cluster](https://docs.primeintellect.ai/api-reference/clusters/mint-a-short-lived-kubernetes-credential-for-a-granted-cluster.md)
+- [Connection details for writing a kubeconfig for a granted cluster](https://docs.primeintellect.ai/api-reference/clusters/connection-details-for-writing-a-kubeconfig-for-a-granted-cluster.md): What `prime factory k8s login` needs to write a kubeconfig: the cluster CA and one entry per pool the caller holds a live grant on.
+- [List Disks](https://docs.primeintellect.ai/api-reference/disks/list-disks.md)
+- [Get Disk](https://docs.primeintellect.ai/api-reference/disks/get-disk.md)
+- [Delete Disk](https://docs.primeintellect.ai/api-reference/disks/delete-disk.md)
+- [Update Disk](https://docs.primeintellect.ai/api-reference/disks/update-disk.md)
+- [List Evaluations](https://docs.primeintellect.ai/api-reference/evals/list-evaluations.md): Get a list of evaluations owned by the authenticated user or a team.
+- [Create Evaluation](https://docs.primeintellect.ai/api-reference/evals/create-evaluation.md): Create a new evaluation
+- [Bulk Delete Evaluations](https://docs.primeintellect.ai/api-reference/evals/bulk-delete-evaluations.md)
+- [Get Evaluation](https://docs.primeintellect.ai/api-reference/evals/get-evaluation.md): Get detailed information about a specific evaluation.
+- [Update Evaluation](https://docs.primeintellect.ai/api-reference/evals/update-evaluation.md): Update an existing evaluation
+- [Delete Evaluation](https://docs.primeintellect.ai/api-reference/evals/delete-evaluation.md)
+- [Finalize Evaluation](https://docs.primeintellect.ai/api-reference/evals/finalize-evaluation.md): Mark an evaluation as complete and compute final statistics.
+- [Get Samples](https://docs.primeintellect.ai/api-reference/evals/get-samples.md): Get samples for a specific evaluation
+- [Push Samples](https://docs.primeintellect.ai/api-reference/evals/push-samples.md): Push evaluation samples
+- [Public List Pools](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-list-pools.md)
+- [Public Reserve Pool](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-reserve-pool.md)
+- [Public Candidate Nodes](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-candidate-nodes.md): Every node of the cluster with whether a reservation could take it now and why not. Advisory: reserve and scale re-check the live nodes. Also says whether the cluster takes reservations at all, so a client can explain a disabled cluster before asking for anything.
+- [Public Release Pool](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-release-pool.md): Release expressed as DELETE on the public adapter; same orchestration as the team adapter's POST /release (202: the deletion completes asynchronously once the cluster has torn the pool down).
+- [Public Scale Pool](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-scale-pool.md)
+- [Public Pool Inventory](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-pool-inventory.md)
+- [Public Kubeconfig Info](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-kubeconfig-info.md)
+- [Public Add Members](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-add-members.md)
+- [Public Remove Member](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-remove-member.md)
+- [Public Release Pool Alias](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-release-pool-alias.md)
+- [Public List Tailscale Credentials](https://docs.primeintellect.ai/api-reference/factory-k8s-pools/public-list-tailscale-credentials.md)
+- [Get Factory Nodes](https://docs.primeintellect.ai/api-reference/factory/get-factory-nodes.md): Per-cluster GPU node tables for the caller's team (the sinfo): node name, coarse state (ready / cordoned / offline / unknown), GPU type and total/used counts, and which allocation the node is assigned to ("slurm" for a claimed node, null otherwise).
+- [Get Factory Status](https://docs.primeintellect.ai/api-reference/factory/get-factory-status.md): Fleet status for the caller's team: cluster capacity split into training / inference / slurm allocations with reserved, in-use, idle-inside, unassigned and unknown GPU counts plus per-source freshness.
+- [Get Factory Utilization](https://docs.primeintellect.ai/api-reference/factory/get-factory-utilization.md): The team's Model Factory utilization curve: Slurm node allocated/idle counts per bucket, derived from the slurmdbd accounting record with the live jobs read as the truth for the current bucket. Per-source freshness travels in `sources`; gaps are gaps, never zero-filled.
+- [Get Factory Workloads](https://docs.primeintellect.ai/api-reference/factory/get-factory-workloads.md): The team's Model Factory workloads feed (the squeue): leaf training runs, inference deployments and native Slurm jobs with owner, state, requested/allocated GPUs, per-source freshness and — for terminal states (completed/failed/stopped/all) — the completion stamp of the terminal record (`ended_at`),…
+- [Get Cluster Node Metrics](https://docs.primeintellect.ai/api-reference/factory/get-cluster-node-metrics.md): Per-node GPU and host metrics for one dedicated cluster. The caller must be a member of the team the cluster is dedicated to; any other cluster id (or a `node` outside the cluster) is a 404. A 200 with `available=false` means there is no data for the cluster; a 503 means the metrics store cannot be…
+- [Request Cluster Node Reboot](https://docs.primeintellect.ai/api-reference/factory/request-cluster-node-reboot.md): Ask for a graceful reboot of one GPU node of a dedicated cluster.
+- [Submit Feedback](https://docs.primeintellect.ai/api-reference/feedback/submit-feedback.md)
+- [Create Hosted Evaluation](https://docs.primeintellect.ai/api-reference/hosted-evaluations/create-hosted-evaluation.md): Create and start a hosted evaluation.
+- [Get Inference Models](https://docs.primeintellect.ai/api-reference/hosted-evaluations/get-inference-models.md): Get available models from Prime Inference API for hosted evaluations
+- [Cancel Hosted Evaluation Route](https://docs.primeintellect.ai/api-reference/hosted-evaluations/cancel-hosted-evaluation-route.md): Cancel a running hosted evaluation.
+- [Get Hosted Evaluation Logs Route](https://docs.primeintellect.ai/api-reference/hosted-evaluations/get-hosted-evaluation-logs-route.md): Get real-time logs from the sandbox running a hosted evaluation.
+- [Upload Hosted Evaluation Logs Route](https://docs.primeintellect.ai/api-reference/hosted-evaluations/upload-hosted-evaluation-logs-route.md): Store the runner's final log. Called by the hosted-eval sandbox itself as it exits, with the run's own key; a VM sandbox is gone before the exit webhook.
+- [Get a link to one file, by its id](https://docs.primeintellect.ai/api-reference/hub/get-a-link-to-one-file-by-its-id.md)
+- [List and search packages](https://docs.primeintellect.ai/api-reference/hub/list-and-search-packages.md)
+- [Create a package; never returns an existing one](https://docs.primeintellect.ai/api-reference/hub/create-a-package;-never-returns-an-existing-one.md)
+- [Get a package and its latest release](https://docs.primeintellect.ai/api-reference/hub/get-a-package-and-its-latest-release.md)
+- [Soft-delete a package; its name stays reserved](https://docs.primeintellect.ai/api-reference/hub/soft-delete-a-package;-its-name-stays-reserved.md)
+- [Change a package's settings](https://docs.primeintellect.ai/api-reference/hub/change-a-packages-settings.md)
+- [List a package's refs, starting with the computed `latest`](https://docs.primeintellect.ai/api-reference/hub/list-a-packages-refs-starting-with-the-computed-`latest`.md)
+- [Point a named ref at a release; `latest` is read-only](https://docs.primeintellect.ai/api-reference/hub/point-a-named-ref-at-a-release;-`latest`-is-read-only.md)
+- [Delete a named ref; `latest` is read-only](https://docs.primeintellect.ai/api-reference/hub/delete-a-named-ref;-`latest`-is-read-only.md)
+- [List a package's releases, newest upload first](https://docs.primeintellect.ai/api-reference/hub/list-a-packages-releases-newest-upload-first.md)
+- [Start a release and get links to upload its artifacts](https://docs.primeintellect.ai/api-reference/hub/start-a-release-and-get-links-to-upload-its-artifacts.md)
+- [Get one release by version, ref name or content hash](https://docs.primeintellect.ai/api-reference/hub/get-one-release-by-version-ref-name-or-content-hash.md)
+- [Hard-delete a release of a private package, within 24 hours of uploading it, or with an admin grant](https://docs.primeintellect.ai/api-reference/hub/hard-delete-a-release-of-a-private-package-within-24-hours-of-uploading-it-or-with-an-admin-grant.md)
+- [Yank a release or undo a yank](https://docs.primeintellect.ai/api-reference/hub/yank-a-release-or-undo-a-yank.md)
+- [List the top level of a release's files](https://docs.primeintellect.ai/api-reference/hub/list-the-top-level-of-a-releases-files.md)
+- [List a directory of a release, or get a link to one of its files](https://docs.primeintellect.ai/api-reference/hub/list-a-directory-of-a-release-or-get-a-link-to-one-of-its-files.md)
+- [Verify a release's uploads and publish it](https://docs.primeintellect.ai/api-reference/hub/verify-a-releases-uploads-and-publish-it.md)
+- [Resolve a ref to one release and how to install it; creates nothing](https://docs.primeintellect.ai/api-reference/hub/resolve-a-ref-to-one-release-and-how-to-install-it;-creates-nothing.md)
+- [List one directory of a release, by the release's id](https://docs.primeintellect.ai/api-reference/hub/list-one-directory-of-a-release-by-the-releases-id.md)
+- [Get links to download many of an owner's stored tasks](https://docs.primeintellect.ai/api-reference/hub/get-links-to-download-many-of-an-owners-stored-tasks.md)
+- [Get a link to download one version of a stored task](https://docs.primeintellect.ai/api-reference/hub/get-a-link-to-download-one-version-of-a-stored-task.md)
+- [Start or resume the upload of one large task, in parts](https://docs.primeintellect.ai/api-reference/hub/start-or-resume-the-upload-of-one-large-task-in-parts.md)
+- [Check an uploaded task and record it as a version](https://docs.primeintellect.ai/api-reference/hub/check-an-uploaded-task-and-record-it-as-a-version.md)
+- [Get one version of a stored task, by the version's id](https://docs.primeintellect.ai/api-reference/hub/get-one-version-of-a-stored-task-by-the-versions-id.md)
+- [Get a link to download a task version, by the version's id](https://docs.primeintellect.ai/api-reference/hub/get-a-link-to-download-a-task-version-by-the-versions-id.md)
+- [List the stored tasks you can read](https://docs.primeintellect.ai/api-reference/hub/list-the-stored-tasks-you-can-read.md)
+- [Upload up to 16 small tasks in one request](https://docs.primeintellect.ai/api-reference/hub/upload-up-to-16-small-tasks-in-one-request.md)
+- [Add and remove labels on many of an owner's stored tasks](https://docs.primeintellect.ai/api-reference/hub/add-and-remove-labels-on-many-of-an-owners-stored-tasks.md)
+- [Get a stored task, its versions and one version's content](https://docs.primeintellect.ai/api-reference/hub/get-a-stored-task-its-versions-and-one-versions-content.md)
+- [Rename a stored task, edit its description or labels, or archive or restore it](https://docs.primeintellect.ai/api-reference/hub/rename-a-stored-task-edit-its-description-or-labels-or-archive-or-restore-it.md)
+- [List the stored tasksets you can read](https://docs.primeintellect.ai/api-reference/hub/list-the-stored-tasksets-you-can-read.md)
+- [Create a stored taskset](https://docs.primeintellect.ai/api-reference/hub/create-a-stored-taskset.md)
+- [Get a stored taskset and its latest release](https://docs.primeintellect.ai/api-reference/hub/get-a-stored-taskset-and-its-latest-release.md)
+- [Edit a stored taskset's description, or archive or restore it](https://docs.primeintellect.ai/api-reference/hub/edit-a-stored-tasksets-description-or-archive-or-restore-it.md)
+- [List the tasks in a stored taskset's editable list](https://docs.primeintellect.ai/api-reference/hub/list-the-tasks-in-a-stored-tasksets-editable-list.md)
+- [Add tasks to a stored taskset and take tasks out](https://docs.primeintellect.ai/api-reference/hub/add-tasks-to-a-stored-taskset-and-take-tasks-out.md)
+- [List a stored taskset's releases, newest first](https://docs.primeintellect.ai/api-reference/hub/list-a-stored-tasksets-releases-newest-first.md)
+- [Seal a release: pin each member's latest version](https://docs.primeintellect.ai/api-reference/hub/seal-a-release:-pin-each-members-latest-version.md)
+- [Get one release of a stored taskset](https://docs.primeintellect.ai/api-reference/hub/get-one-release-of-a-stored-taskset.md)
+- [Get links to download a release's task archives, 1,000 a page](https://docs.primeintellect.ai/api-reference/hub/get-links-to-download-a-releases-task-archives-1000-a-page.md)
+- [Get a link to download a release's manifest](https://docs.primeintellect.ai/api-reference/hub/get-a-link-to-download-a-releases-manifest.md)
+- [List User Images](https://docs.primeintellect.ai/api-reference/images/list-user-images.md): List images and builds for the current user, scoped by team context. Returns personal images by default, or team images if teamId is provided.
+- [Update Images](https://docs.primeintellect.ai/api-reference/images/update-images.md): Update one or many logical images: visibility, name/tag, and owner.
+- [Initiate Image Build](https://docs.primeintellect.ai/api-reference/images/initiate-image-build.md): Build a VM image from a public source or an uploaded Dockerfile context.
+- [Get Build Status](https://docs.primeintellect.ai/api-reference/images/get-build-status.md): Get the status of an image build.
+- [Start Image Build](https://docs.primeintellect.ai/api-reference/images/start-image-build.md): Start the image build process after uploading the build context.
+- [List Image Builds](https://docs.primeintellect.ai/api-reference/images/list-image-builds.md): List all image builds for the current user.
+- [Delete User Image](https://docs.primeintellect.ai/api-reference/images/delete-user-image.md): Delete a user image from the database and Google Artifact Registry.
+- [Get Catalog](https://docs.primeintellect.ai/api-reference/inference/get-catalog.md): Deployable catalog models, and the team's clusters with the models each can run; with `primeClusterId`, only the models that cluster runs. Without `teamId`, the models alone: a personal deploy runs on Prime's on-demand pool.
+- [Deploy Checkpoint](https://docs.primeintellect.ai/api-reference/inference/deploy-checkpoint.md): Serve step `step` of training run `runId`. Returns the deployment already serving that checkpoint, if any. The personal owner or a member of the owning team can deploy on-demand. Only a team can deploy on its own cluster.
+- [Deploy](https://docs.primeintellect.ai/api-reference/inference/deploy.md): Deploy catalog model `modelCatalogId` onto the team-owned cluster `primeClusterId`, or without one onto Prime's on-demand pool, billed to `teamId` or, without it, to the caller.
+- [List Deployments](https://docs.primeintellect.ai/api-reference/inference/list-deployments.md): Team `teamId`'s deployments, or without it the caller's personal ones.
+- [Get Deployment](https://docs.primeintellect.ai/api-reference/inference/get-deployment.md)
+- [Delete Deployment](https://docs.primeintellect.ai/api-reference/inference/delete-deployment.md): Delete a deployment: its route and workers are torn down and its billing stops. A team admin, or its creator while still a member, may delete a team deployment; only its owner may delete a personal one. Returns it as `TERMINATING`.
+- [Scale Deployment](https://docs.primeintellect.ai/api-reference/inference/scale-deployment.md): Set a running deployment's replica count. Any member of its team, or the owner of a personal one, may scale it; on-demand scale-ups reserve and bill the added GPUs.
+- [List Trace Capture](https://docs.primeintellect.ai/api-reference/inference/list-trace-capture.md)
+- [Set Trace Capture](https://docs.primeintellect.ai/api-reference/inference/set-trace-capture.md)
+- [Ingest Metrics](https://docs.primeintellect.ai/api-reference/metrics/ingest-metrics.md): Log metric records for a run. Retrying the same body is safe.
+- [Get Pods](https://docs.primeintellect.ai/api-reference/pods/get-pods.md)
+- [Get Pods History](https://docs.primeintellect.ai/api-reference/pods/get-pods-history.md)
+- [Get Pods Status](https://docs.primeintellect.ai/api-reference/pods/get-pods-status.md)
+- [Get Pod](https://docs.primeintellect.ai/api-reference/pods/get-pod.md)
+- [Delete Pod](https://docs.primeintellect.ai/api-reference/pods/delete-pod.md)
+- [Get Recipe Catalog](https://docs.primeintellect.ai/api-reference/recipes/get-recipe-catalog.md): The published prime-rl recipe catalog that primeintellect.ai/recipes renders and that one-click launches resolve against.
+- [List Secrets](https://docs.primeintellect.ai/api-reference/secrets/list-secrets.md): List global secrets for the authenticated user or a team.
+- [Create Secret](https://docs.primeintellect.ai/api-reference/secrets/create-secret.md): Create a new global secret.
+- [Get Secret](https://docs.primeintellect.ai/api-reference/secrets/get-secret.md): Get a specific secret by ID.
+- [Delete Secret](https://docs.primeintellect.ai/api-reference/secrets/delete-secret.md): Delete a secret.
+- [Update Secret](https://docs.primeintellect.ai/api-reference/secrets/update-secret.md): Update an existing secret.
+- [Get Connection Info](https://docs.primeintellect.ai/api-reference/slurm-clusters/get-connection-info.md): SSH coordinates for one RUNNING Slurm cluster deployment.
+- [List Clusters](https://docs.primeintellect.ai/api-reference/slurm-clusters/list-clusters.md)
+- [Deploy Cluster](https://docs.primeintellect.ai/api-reference/slurm-clusters/deploy-cluster.md): Deploy a Slurm cluster onto one of the team's dedicated clusters.
+- [List Members](https://docs.primeintellect.ai/api-reference/slurm-clusters/list-members.md)
+- [Add Member](https://docs.primeintellect.ai/api-reference/slurm-clusters/add-member.md)
+- [Remove Member](https://docs.primeintellect.ai/api-reference/slurm-clusters/remove-member.md)
+- [Add Member Ssh Key](https://docs.primeintellect.ai/api-reference/slurm-clusters/add-member-ssh-key.md): Add one SSH key to an already-existing member.
+- [Remove Member Ssh Key](https://docs.primeintellect.ai/api-reference/slurm-clusters/remove-member-ssh-key.md): Remove one SSH key by (url-safe-base64) prefix.
+- [Resize Cluster](https://docs.primeintellect.ai/api-reference/slurm-clusters/resize-cluster.md): Resize a Slurm cluster by changing its worker node count.
+- [Get Ssh Keys](https://docs.primeintellect.ai/api-reference/ssh-keys/get-ssh-keys.md)
+- [Upload Ssh Key](https://docs.primeintellect.ai/api-reference/ssh-keys/upload-ssh-key.md)
+- [Delete Ssh Key](https://docs.primeintellect.ai/api-reference/ssh-keys/delete-ssh-key.md)
+- [Set Primary Key](https://docs.primeintellect.ai/api-reference/ssh-keys/set-primary-key.md)
+- [List Team Members](https://docs.primeintellect.ai/api-reference/teams/list-team-members.md)
+- [List Tokens](https://docs.primeintellect.ai/api-reference/api-keys/list-tokens.md)
+- [Delete Token](https://docs.primeintellect.ai/api-reference/api-keys/delete-token.md)
+- [Disable Token](https://docs.primeintellect.ai/api-reference/api-keys/disable-token.md): Disable an API key. Re-enabling is dashboard-only, so a leaked key cannot turn back on keys its owner disabled.
+- [Get Available Fft Models](https://docs.primeintellect.ai/api-reference/training/get-available-fft-models.md): The on-demand GPU types the caller can buy and the dedicated clusters it can pin with `clusterId`.
+- [Get Available Gpu Types](https://docs.primeintellect.ai/api-reference/training/get-available-gpu-types.md): GPU types the caller could dispatch a dedicated FFT run on.
+- [Create Dedicated Run](https://docs.primeintellect.ai/api-reference/training/create-dedicated-run.md): Dispatch a dedicated full-FT prime-rl run on a registered PrimeCluster.
+- [Validate Dedicated Run](https://docs.primeintellect.ai/api-reference/training/validate-dedicated-run.md): Validate a run where POST /runs would place it, without creating it.
+- [Delete Dedicated Run](https://docs.primeintellect.ai/api-reference/training/delete-dedicated-run.md): Delete a dedicated run and its linked job.
+- [Get Dedicated Run Action](https://docs.primeintellect.ai/api-reference/training/get-dedicated-run-action.md): Poll a component control action on a running dedicated run.
+- [Get Dedicated Run Config](https://docs.primeintellect.ai/api-reference/training/get-dedicated-run-config.md): Read the live-editable orchestrator config for a running RL run.
+- [Patch Dedicated Run Config](https://docs.primeintellect.ai/api-reference/training/patch-dedicated-run-config.md): Apply live orchestrator config updates to a running RL run.
+- [Pause Dedicated Run](https://docs.primeintellect.ai/api-reference/training/pause-dedicated-run.md): Pause a running dedicated run for good at its next checkpoint.
+- [Resume Dedicated Run](https://docs.primeintellect.ai/api-reference/training/resume-dedicated-run.md): Resume a PAUSED dedicated run as a new run from its checkpoint.
+- [List Volumes](https://docs.primeintellect.ai/api-reference/training/list-volumes.md)
+- [Create Volume](https://docs.primeintellect.ai/api-reference/training/create-volume.md)
+- [Volume Usage](https://docs.primeintellect.ai/api-reference/training/volume-usage.md): The caller's (team's) volume totals: bytes used and volume count.
+- [Delete Volume](https://docs.primeintellect.ai/api-reference/training/delete-volume.md)
+- [Expand Volume](https://docs.primeintellect.ai/api-reference/training/expand-volume.md): Raise a volume's size cap; volumes can't shrink.
+- [List Volume Sessions](https://docs.primeintellect.ai/api-reference/training/list-volume-sessions.md): The caller's sessions that still block deleting the volume.
+- [Create Volume Session](https://docs.primeintellect.ai/api-reference/training/create-volume-session.md)
+- [Get Volume Session](https://docs.primeintellect.ai/api-reference/training/get-volume-session.md)
+- [Stop Volume Session](https://docs.primeintellect.ai/api-reference/training/stop-volume-session.md)
+- [Volume Transfer](https://docs.primeintellect.ai/api-reference/training/volume-transfer.md): Where `prime volumes get/put` should transfer (ENG-6585). A put needs rft:write, like every other volume write, and refuses an account blacklisted for hosted training, like creating a volume.
+- [Volume Transfer Release](https://docs.primeintellect.ai/api-reference/training/volume-transfer-release.md): A finished direct put releases its lease (`leaseId` from transfer), so runs and deletes stop waiting on it. Idempotent; needs what a put needs (rft:write).
+- [List Tunnels Endpoint](https://docs.primeintellect.ai/api-reference/tunnel/list-tunnels-endpoint.md): List all active tunnels for the current user.
+- [Create Tunnel Endpoint](https://docs.primeintellect.ai/api-reference/tunnel/create-tunnel-endpoint.md): Create a new tunnel for exposing a local service.
+- [Bulk Delete Tunnels Endpoint](https://docs.primeintellect.ai/api-reference/tunnel/bulk-delete-tunnels-endpoint.md): Bulk soft-delete multiple tunnels by IDs or labels.
+- [Get Tunnel Status Endpoint](https://docs.primeintellect.ai/api-reference/tunnel/get-tunnel-status-endpoint.md): Get status of a specific tunnel.
+- [Delete Tunnel Endpoint](https://docs.primeintellect.ai/api-reference/tunnel/delete-tunnel-endpoint.md): Delete a tunnel and disconnect any active clients.
+- [Set Username Slug](https://docs.primeintellect.ai/api-reference/user/set-username-slug.md)
+- [List My Teams](https://docs.primeintellect.ai/api-reference/user/list-my-teams.md)
+- [Get Whoami](https://docs.primeintellect.ai/api-reference/user/get-whoami.md)
+- [Overview](https://docs.primeintellect.ai/cli-reference/introduction.md): Command line interface for managing Prime Intellect compute, RL environments and code sandboxes.
+- [Configuration](https://docs.primeintellect.ai/cli-reference/config-cli.md): Configure your Prime CLI settings
+- [Inference deployments](https://docs.primeintellect.ai/cli-reference/inference-deployments.md): Commands and options for catalog models, training checkpoints, and dedicated endpoint lifecycle management.
+- [Teams](https://docs.primeintellect.ai/cli-reference/teams.md): Manage and view your teams and team members
+- [Environments Hub](https://docs.primeintellect.ai/cli-reference/environments.md): Create, install and manage environments from the Environments Hub
+
+## OpenAPI Specs
+
+- [openapi](https://api.primeintellect.ai/api/v1/sandbox/openapi.json)
+- [openapi](https://api.primeintellect.ai/api/v1/traces/openapi.json)
+- [openapi](https://api.primeintellect.ai/openapi.json)
+
+## Optional
+
+- [Join Discord](https://discord.gg/ZTFydGWPKj)
+- [Twitter](https://twitter.com/PrimeIntellect)
+- [Blog](https://www.primeintellect.ai/blog)

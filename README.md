@@ -1,7 +1,61 @@
 # buy-side-intake
 
-Synthetic buy-side intake. One invented teaser and a fund mandate go in. The model returns one decision: `fits`, `not_a_fit`, `needs_your_read`, or `no_fund_yet`. A sealed grader scores that decision. The model never sees the label.
+Synthetic buy-side intake. One invented teaser and a firm pack go in. The model writes one structured read: `fits`, `not_a_fit`, `needs_your_read`, or `no_fund_yet`, plus `fund_ids`. A sealed grader scores that read. The solver never sees the label.
 
-This is a Prime Intellect verifiers v1 taskset. Install, baseline, train, and held-out eval use their commands. Held-out is the number that counts after training.
+This is a verifiers v1 taskset. Isolated scoring. Binary primary reward. Held-out is the number that counts after training.
 
 The tree contains no real firm, teaser, person, or client document.
+
+## Taskset
+
+- **Source:** synthetic teasers and an invented firm pack
+- **Size:** 80 train, 64 held-out
+- **Prompting:** task contract only. No role prompt.
+- **Harness:** `null` for the first baseline. `bash` reported apart.
+- **Runtime:** `docker` local, `prime` published
+- **Scoring:** `isolated`
+- **Reward:** `1.0` iff `kind` and the `fund_ids` set match the sealed label
+
+Hold kinds are `needs_your_read` and `no_fund_yet`. A commit against a hold is recorded apart from a wrong commit.
+
+## Visibility
+
+| Artifact | Solver | Grader |
+|---|---|---|
+| Teaser | yes | yes |
+| Firm pack | yes | yes |
+| `read.json` | write | read |
+| Labels | never | `stage_verifier` only |
+
+## Status
+
+Live pin is in [`docs/PINNED.md`](docs/PINNED.md). Dated source captures are in [`docs/sources/`](docs/sources/). The installable package, fixtures, and reported numbers land in later commits.
+
+## Evaluation
+
+Commands below are the pinned path. They run after the package exists.
+
+```bash
+uv run vf-validate buy-side-intake --runtime.type docker -n 1 --only-setup
+uv run vf-validate buy-side-intake --runtime.type docker -n 1 --only-gold
+uv run vf-validate buy-side-intake --runtime.type docker -n 1 --only-noop
+uv run vf-run buy-side-intake -n 1 -r 1 -v --env.agent.harness.id null --env.agent.runtime.type docker
+uv run eval buy-side-intake -n 3 -r 1 -c 4 --run.name smoke --log.level debug --env.agent.harness.id null --env.agent.runtime.type docker
+```
+
+Gold and noop pass before any model token. Smoke is 3 tasks, 1 rollout, and is not a reported number. Full evals use `group_size=8`. See [`skills/evaluation/SKILL.md`](skills/evaluation/SKILL.md).
+
+## Layout
+
+```
+README.md
+AGENTS.md
+LICENSE
+docs/PINNED.md          live pin: models, commands, SPEC corrections
+docs/sources/           dated captures of the docs this pin used
+skills/                 evaluation and environment workflows
+```
+
+## Changelog
+
+- 2026-12-30: Pin CLI, models, harness, runtime, sampling, and live-doc corrections. Hub owner `dstape`.

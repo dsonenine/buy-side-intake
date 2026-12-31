@@ -1,0 +1,12 @@
+---
+description: Hold buy-side-intake to the project quality bar and stage gates
+alwaysApply: true
+---
+
+# buy-side-intake
+
+Load `AGENTS.md`, then `skills/quality-bar/SKILL.md` and `skills/stage-gate/SKILL.md`.
+
+Commands come from `docs/PINNED.md`. Where a live doc disagrees with `SPEC.md`, the live doc is the command source.
+
+The solver never sees labels. Primary reward is binary. Gold and noop pass before any model token. Paid Prime work stays on personal `dstape`. Check `prime wallet` before each paid stage. The founder marks tally boxes.
