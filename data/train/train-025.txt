@@ -1,14 +1,30 @@
-ARRIVAL train-025
+PROJECT BRAMBLE-TRAIN-025
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Westmere Offer 1 is a consumer home services HVAC operator in the Carolinas.
-Founded 2013. Headcount 37.
-Customers: homeowners.
-Repeat pattern: one-off residential calls.
-LTM revenue 2.0.
-LTM adjusted EBITDA 0.3.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Residential HVAC shop selling to homeowners.
+
+BUSINESS OVERVIEW
+Westmere Home Air 1. Westmere Home Air installs and repairs furnaces and condensers in single-family homes. Tickets are one-off calls. There is no commercial contract book. This arrival is unit 1 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Homeowners. One-off residential calls.
+
+FINANCIAL SNAPSHOT
+LTM revenue 1.4. LTM cash flow 0.32.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

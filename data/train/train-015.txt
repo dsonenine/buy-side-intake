@@ -1,14 +1,30 @@
-ARRIVAL train-015
+PROJECT DUNLIN-TRAIN-015
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Fieldnote Facilities 7 is a commercial HVAC and facilities services operator in the Sun Belt.
-Founded 2003. Headcount 27.
-Customers: hospitals' plant rooms, schools, and light industrial sites.
-Repeat pattern: service agreements renew and pull through repair work.
-LTM revenue 6.7.
-LTM adjusted EBITDA 1.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Compliance filing and sampling firm on retainer to industrial sites.
+
+BUSINESS OVERVIEW
+Plover Environmental Filings keeps discharge permits, stack tests, and monthly reports current for factories. Retainers renew. Extra sampling bills against the same sites when a permit changes.
+
+INVESTMENT HIGHLIGHTS
+- Retainer revenue is the majority of the book.
+- Client factories renew because the permit calendar does not stop.
+- Largest client was 9 percent of LTM revenue.
+- Two licensed samplers stay.
+- Project-only spill work is a minority.
+
+CUSTOMER PROFILE
+Customers are plant environmental managers under annual retainers.
+
+FINANCIAL SNAPSHOT
+LTM revenue 2.6. Prior-year revenue 2.4. LTM adjusted EBITDA 0.6.
 Figures on this page are claimed.
+
+TRANSACTION
+Founder sale. Practice lead stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

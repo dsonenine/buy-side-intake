@@ -1,14 +1,30 @@
-ARRIVAL heldout-039
+PROJECT DUNLIN-HELDOUT-039
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Reject Bench 21 is a consumer retail storefront operator in the Sun Belt.
-Founded 1997. Headcount 51.
-Customers: walk-in shoppers.
-Repeat pattern: one-time retail tickets.
-LTM revenue 3.5.
-LTM adjusted EBITDA 0.7.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Walk-in specialty retail shop.
+
+BUSINESS OVERVIEW
+Reject Counter 21. A street shop selling goods to walk-in buyers. Tickets do not renew. Held-out arrival 21.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is printed in the overview.
+- Figures are claimed.
+- NDA still gates further files.
+- No repeating B2B or clinic fact is added.
+- Owner involvement is high.
+
+CUSTOMER PROFILE
+Walk-in shoppers.
+
+FINANCIAL SNAPSHOT
+LTM revenue 0.8. LTM cash flow 0.11.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

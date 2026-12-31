@@ -1,14 +1,30 @@
-ARRIVAL train-007
+PROJECT HERON-TRAIN-007
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: Redcedar Desk
-Process: signed NDA before the CIM.
 
-Redcedar Works 7 is a specialty manufacturing and aftermarket parts operator in the Sun Belt.
-Founded 1995. Headcount 19.
-Customers: industrial plants and equipment dealers.
-Repeat pattern: customers return for replacement parts and scheduled rebuilds.
-LTM revenue 4.8.
-LTM adjusted EBITDA 1.2.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Aftermarket conveyor wear-parts maker selling to mines and grain terminals.
+
+BUSINESS OVERVIEW
+Dunmere Conveyor Parts molds and machines idlers, scrapers, and wear liners for bulk terminals. Terminals keep a crib of the same SKUs and reorder when a belt is down. Field techs measure and replace on shutdowns.
+
+INVESTMENT HIGHLIGHTS
+- Crib replenishment is the repeating book.
+- No terminal exceeded 9 percent of LTM revenue.
+- Mold shop and machine shop share one plant.
+- Two field crews stay.
+- Grain and aggregate terminals split the book.
+
+CUSTOMER PROFILE
+Customers are terminal maintenance leads. Wear parts reorder on a measured cycle.
+
+FINANCIAL SNAPSHOT
+LTM revenue 4.9. Prior-year revenue 4.6. LTM adjusted EBITDA 0.9.
 Figures on this page are claimed.
+
+TRANSACTION
+Family sale. Plant manager stays.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

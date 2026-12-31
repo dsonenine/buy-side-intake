@@ -1,15 +1,30 @@
-ARRIVAL train-044
+PROJECT IVORY-TRAIN-044
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Westmere Offer 20 is a hospital system operator in the Inland Empire.
-Founded 2002. Headcount 56.
-Customers: inpatient admissions.
-Repeat pattern: hospital collections.
-Payer mix: single public payer.
-LTM revenue 3.9.
-LTM adjusted EBITDA 0.9.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Community hospital system with inpatient admissions.
+
+BUSINESS OVERVIEW
+Northfen Regional Hospital 20. Northfen Regional Hospital runs inpatient beds, an emergency department, and employed physicians. Collections depend on facility fees and a concentrated public-payer mix. This arrival is unit 20 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Inpatient admissions. Hospital collections.
+
+FINANCIAL SNAPSHOT
+LTM revenue 84.0. LTM operating surplus 3.1.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

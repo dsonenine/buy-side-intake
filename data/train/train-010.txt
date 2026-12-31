@@ -1,14 +1,30 @@
-ARRIVAL train-010
+PROJECT KESTREL-TRAIN-010
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Fieldnote Facilities 2 is a commercial HVAC and facilities services operator in the Ohio Valley.
-Founded 1998. Headcount 22.
-Customers: hospitals' plant rooms, schools, and light industrial sites.
-Repeat pattern: service agreements renew and pull through repair work.
-LTM revenue 6.2.
-LTM adjusted EBITDA 1.2.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Multi-trade commercial plumbing and HVAC platform in the Great Lakes.
+
+BUSINESS OVERVIEW
+Quillan Mechanical Desk self-performs commercial plumbing, process piping, HVAC, and standby power for government sites and national accounts. Recurring and repeat service is more than a fifth of revenue. A CFO and an operations manager run the week.
+
+INVESTMENT HIGHLIGHTS
+- More than 200 commercial accounts in the trailing year.
+- Recurring or repeat service exceeds a fifth of revenue.
+- Backlog and pipeline are stated separately.
+- Owner hours are limited. Field leadership stays.
+- No single national account dominates the book.
+
+CUSTOMER PROFILE
+Customers are facility teams at government, fitness, retail, and restaurant sites. Service calls repeat.
+
+FINANCIAL SNAPSHOT
+LTM revenue 5.4. LTM adjusted EBITDA 1.16. Margin 21 percent.
 Figures on this page are claimed.
+
+TRANSACTION
+Founder sale. CFO and operations manager stay.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

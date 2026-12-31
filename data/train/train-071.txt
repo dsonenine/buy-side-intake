@@ -1,14 +1,30 @@
-ARRIVAL train-071
+PROJECT LARCH-TRAIN-071
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
-Sender: Sable & Pine Partners
-Process: signed NDA before the CIM.
+Sender: Sable and Pine Partners
 
-Outside Book 1 is a franchise burger unit operator in the Sun Belt.
-Founded 1999. Headcount 83.
-Customers: retail guests or commodity buyers.
-Repeat pattern: unit sales or commodity offtake.
-LTM revenue 1.8.
-Claimed cash flow 0.4.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Single-unit burger franchise with drive-thru.
+
+BUSINESS OVERVIEW
+Cinder QSR Unit 1. Cinder QSR Unit is a franchised burger restaurant. Sales are guest tickets. Franchisor approval is required to transfer.
+
+INVESTMENT HIGHLIGHTS
+- The sector is named in the overview.
+- The company is coherent and cash-flowing on claimed figures.
+- Further files after NDA.
+- NDA still gates the CIM.
+- Figures are claimed.
+
+CUSTOMER PROFILE
+Retail guests.
+
+FINANCIAL SNAPSHOT
+LTM revenue 1.8. LTM cash flow 0.22.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Process is NDA then CIM.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

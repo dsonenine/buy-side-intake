@@ -1,14 +1,30 @@
-ARRIVAL train-078
+PROJECT GROUSE-TRAIN-078
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Outside Book 8 is a gold mine operator in the Great Lakes.
-Founded 2006. Headcount 90.
-Customers: retail guests or commodity buyers.
-Repeat pattern: unit sales or commodity offtake.
-LTM revenue 2.5.
-Claimed cash flow 0.8.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Permitted gold processing site on mined stockpiles.
+
+BUSINESS OVERVIEW
+Lode Gold Stockpile 8. Lode Gold Stockpile proposes to crush and recover metal from existing piles. There is no clinic, no plant-floor parts book, and no facilities contract.
+
+INVESTMENT HIGHLIGHTS
+- The sector is named in the overview.
+- The company is coherent and cash-flowing on claimed figures.
+- Further files after NDA.
+- NDA still gates the CIM.
+- Figures are claimed.
+
+CUSTOMER PROFILE
+Metal buyers. Commodity offtake.
+
+FINANCIAL SNAPSHOT
+Asking figure printed. Cash flow projected, not completed-period.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Process is NDA then CIM.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

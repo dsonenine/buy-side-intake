@@ -1,14 +1,30 @@
-ARRIVAL train-054
+PROJECT GROUSE-TRAIN-054
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Westmere Offer 30 is a staffing marketplace operator in the Great Lakes.
-Founded 2012. Headcount 66.
-Customers: gig workers and client firms.
-Repeat pattern: no repeating customer base.
-LTM revenue 4.9.
-LTM adjusted EBITDA 1.3.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Residential plumbing shop.
+
+BUSINESS OVERVIEW
+Dunnock Home Plumbing 30. Dunnock Home Plumbing clears drains and replaces water heaters in houses. Calls do not renew under a commercial contract. This arrival is unit 30 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Homeowners. One-off residential calls.
+
+FINANCIAL SNAPSHOT
+LTM revenue 1.1. LTM cash flow 0.27.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

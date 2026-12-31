@@ -1,14 +1,30 @@
-ARRIVAL train-013
+PROJECT BRAMBLE-TRAIN-013
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Fieldnote Facilities 5 is a commercial HVAC and facilities services operator in the Piedmont.
-Founded 2001. Headcount 25.
-Customers: hospitals' plant rooms, schools, and light industrial sites.
-Repeat pattern: service agreements renew and pull through repair work.
-LTM revenue 6.5.
-LTM adjusted EBITDA 1.3.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Managed IT and security provider with assignable contracts in the Mid-Atlantic.
+
+BUSINESS OVERVIEW
+Wrenholt Managed IT runs monitoring, backup, and endpoint security for law, accounting, and manufacturing clients. Every managed client sits on one master agreement with auto-renewal. Assignment to a buyer does not require client consent.
+
+INVESTMENT HIGHLIGHTS
+- About 82 percent of revenue is contracted recurring.
+- Average client tenure claimed at 13 years.
+- Largest client was 11.5 percent of monthly recurring revenue.
+- One small account lost to a competitor in 36 months.
+- Owner pursuing a planned exit. Delivery team stays.
+
+CUSTOMER PROFILE
+Customers are business clients under a master services agreement. Contracts renew.
+
+FINANCIAL SNAPSHOT
+LTM revenue 1.2. LTM cash flow 0.49. Monthly recurring revenue claimed near 0.034.
 Figures on this page are claimed.
+
+TRANSACTION
+Planned exit. Documented run-state.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

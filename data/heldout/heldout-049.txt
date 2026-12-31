@@ -1,14 +1,30 @@
-ARRIVAL heldout-049
+PROJECT BRAMBLE-HELDOUT-049
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Hard Slice 3 is a specialty manufacturing operator in the Carolinas.
-Founded 2007. Headcount 61.
-Customers: equipment dealers.
-Repeat pattern: customers return for parts.
-LTM revenue 5.5.
-Buyer must apply its own size test. The figure required for that test is withheld.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Specialty manufacturing arrival that asks for a size test and withholds the figure.
+
+BUSINESS OVERVIEW
+Quiet Harbor Gear sells replacement parts to equipment dealers. Customers and repeat purchase are printed. The reader is told to apply a size test. The figure required for that test is withheld.
+
+INVESTMENT HIGHLIGHTS
+- Buyer is asked to apply its own size test.
+- The figure for that test is withheld.
+- Customer and repeat pattern printed.
+- NDA still applies.
+- Figures that appear are claimed.
+
+CUSTOMER PROFILE
+Equipment dealers. Customers return for parts.
+
+FINANCIAL SNAPSHOT
+LTM revenue 5.5. Earnings figure withheld.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

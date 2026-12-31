@@ -37,7 +37,7 @@ def main() -> None:
     for path in sorted(train_labels.glob("*.json")):
         files[f"labels/train/{path.name}"] = digest(path)
     heldout_hash = digest_tree(HELDOUT_LABELS)
-    seal["dataset"] = "v1"
+    seal["dataset"] = "v2"
     seal["heldout_labels_sha256"] = heldout_hash
     seal["dataset_files"] = files
     seal_path.write_text(json.dumps(seal, indent=2) + "\n", encoding="utf-8")

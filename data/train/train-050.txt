@@ -1,14 +1,30 @@
-ARRIVAL train-050
+PROJECT CORVID-TRAIN-050
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Westmere Offer 26 is a staffing marketplace operator in the Ohio Valley.
-Founded 2008. Headcount 62.
-Customers: gig workers and client firms.
-Repeat pattern: no repeating customer base.
-LTM revenue 4.5.
-LTM adjusted EBITDA 1.1.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Staffing marketplace matching gig workers to client firms.
+
+BUSINESS OVERVIEW
+Gilder Staffing Exchange 26. Gilder Staffing Exchange posts shifts and takes a spread. Workers are not employees of a repeating service contract. Client firms churn. This arrival is unit 26 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Gig workers and client firms. No repeating customer base.
+
+FINANCIAL SNAPSHOT
+LTM revenue 3.1. LTM cash flow 0.28.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

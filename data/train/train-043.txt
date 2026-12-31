@@ -1,14 +1,30 @@
-ARRIVAL train-043
+PROJECT HERON-TRAIN-043
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Westmere Offer 19 is a project-based construction operator in the Front Range.
-Founded 2001. Headcount 55.
-Customers: general contractors.
-Repeat pattern: project pipeline only.
-LTM revenue 3.8.
-LTM adjusted EBITDA 0.9.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Project-based commercial construction shop.
+
+BUSINESS OVERVIEW
+Bramble Site Builders 19. Bramble Site Builders bids tenant improvements and ground-up shells. Revenue is a project pipeline. When the backlog burns off, the next job must be won again. This arrival is unit 19 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+General contractors and developers. Project pipeline only.
+
+FINANCIAL SNAPSHOT
+LTM revenue 6.2. LTM cash flow 0.41.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

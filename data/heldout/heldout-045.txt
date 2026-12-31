@@ -1,14 +1,30 @@
-ARRIVAL heldout-045
+PROJECT JUNCO-HELDOUT-045
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: North Quay Advisors
-Process: signed NDA before the CIM.
 
-Reject Bench 27 is a drug development laboratory operator in the Piedmont.
-Founded 2003. Headcount 57.
-Customers: research sponsors.
-Repeat pattern: grant milestones.
-LTM revenue 4.1.
-LTM adjusted EBITDA 0.9.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Drug-development assay laboratory.
+
+BUSINESS OVERVIEW
+Reject Assay 27. Sponsor milestones, not clinic collections. Held-out arrival 27.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is printed in the overview.
+- Figures are claimed.
+- NDA still gates further files.
+- No repeating B2B or clinic fact is added.
+- Owner involvement is high.
+
+CUSTOMER PROFILE
+Research sponsors.
+
+FINANCIAL SNAPSHOT
+LTM revenue 2.1. LTM cash flow 0.15.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

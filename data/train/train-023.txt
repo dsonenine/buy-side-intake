@@ -1,15 +1,30 @@
-ARRIVAL train-023
+PROJECT LARCH-TRAIN-023
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Pell Street Clinic 7 is a dental and outpatient clinic operator in the Sun Belt.
-Founded 2011. Headcount 35.
-Customers: local patients on a recurring hygiene and treatment book.
-Repeat pattern: recall visits and continuing care plans.
-Payer mix: commercial and private-pay, no single public payer.
-LTM revenue 1.7.
-LTM adjusted EBITDA 0.6.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Pediatric dental practice with a recall-heavy book.
+
+BUSINESS OVERVIEW
+Tolliver Pediatric Dental sees children on a six-month recall. Hygiene and prevention dominate the schedule. Parents return siblings into the same book.
+
+INVESTMENT HIGHLIGHTS
+- Payer mix is commercial dental plans and private-pay.
+- Recall interval is documented.
+- Two hygienists stay.
+- Owner produces most restorative work.
+- Office days are four per week.
+
+CUSTOMER PROFILE
+Families return on recall. Payer mix printed.
+
+FINANCIAL SNAPSHOT
+LTM collections 1.3. LTM cash flow 0.31. Payer mix printed.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Hygienists stay.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

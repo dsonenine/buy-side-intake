@@ -1,14 +1,30 @@
-ARRIVAL heldout-058
+PROJECT KESTREL-HELDOUT-058
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Uncovered Book 2 is a aluminum processing plant operator in the Ohio Valley.
-Founded 2016. Headcount 70.
-Customers: retail guests or commodity buyers.
-Repeat pattern: unit sales or commodity offtake.
-LTM revenue 2.3.
-Claimed cash flow 0.6.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Aluminum extrusion plant.
+
+BUSINESS OVERVIEW
+Unlisted Extrusion 2. Presses and finishing for industrial profiles.
+
+INVESTMENT HIGHLIGHTS
+- The sector is named in the overview.
+- Company is coherent.
+- Further files after NDA.
+- NDA still applies.
+- Figures claimed.
+
+CUSTOMER PROFILE
+Fabricators.
+
+FINANCIAL SNAPSHOT
+LTM revenue 8.1. Earnings claimed.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

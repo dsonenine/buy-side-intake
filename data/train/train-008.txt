@@ -1,14 +1,30 @@
-ARRIVAL train-008
+PROJECT IVORY-TRAIN-008
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker page
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Redcedar Works 8 is a specialty manufacturing and aftermarket parts operator in the Gulf Coast.
-Founded 1996. Headcount 20.
-Customers: industrial plants and equipment dealers.
-Repeat pattern: customers return for replacement parts and scheduled rebuilds.
-LTM revenue 4.9.
-LTM adjusted EBITDA 1.2.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Pump rebuild and seal-kit supplier to municipal and industrial plants.
+
+BUSINESS OVERVIEW
+Halden Pump Aftermarket rebuilds process pumps and ships seal kits to water plants and factories. A rebuild creates the next kit order. Municipal bid work is a minority of revenue; the repeating book is the installed base.
+
+INVESTMENT HIGHLIGHTS
+- Seal-kit replenishment follows every rebuild.
+- Largest account was 7 percent of LTM revenue.
+- Machine shop and test tank transfer.
+- Service writer and two rebuild techs stay.
+- Municipal work is quoted; industrial work is standing.
+
+CUSTOMER PROFILE
+Customers are plant mechanics and municipal maintenance shops. Kits reorder after each rebuild.
+
+FINANCIAL SNAPSHOT
+LTM revenue 5.2. Prior-year revenue 5.0. LTM adjusted EBITDA 1.0.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Transition for one quarter.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

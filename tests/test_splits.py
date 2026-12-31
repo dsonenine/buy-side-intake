@@ -19,6 +19,28 @@ def test_split_counts() -> None:
     assert all(row["tags"] for row in hard)
 
 
+def test_teasers_are_blind_profiles_and_unique() -> None:
+    texts = []
+    companies = []
+    for split in ("train", "heldout"):
+        for path in sorted((ROOT / "data" / split).glob(f"{split}-*.txt")):
+            text = path.read_text(encoding="utf-8")
+            texts.append(text)
+            assert "HEADLINE" in text
+            assert "BUSINESS OVERVIEW" in text
+            assert "INVESTMENT HIGHLIGHTS" in text
+            assert "CUSTOMER PROFILE" in text
+            assert "FINANCIAL SNAPSHOT" in text
+            assert "PROCESS" in text
+            assert "operator in the" not in text
+            overview = text.split("BUSINESS OVERVIEW\n", 1)[1].split("\n", 1)[0]
+            companies.append(overview.split(". ", 1)[0])
+            assert len(text.splitlines()) >= 24
+    assert len(texts) == 144
+    assert len(set(texts)) == 144
+    assert len(set(companies)) == 144
+
+
 def test_heldout_mix() -> None:
     labels = list((ROOT / "src/buy_side_intake/private/labels/heldout").glob("*.json"))
     if not labels:

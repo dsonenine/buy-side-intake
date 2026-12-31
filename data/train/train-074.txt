@@ -1,14 +1,30 @@
-ARRIVAL train-074
+PROJECT CORVID-TRAIN-074
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Fieldnote Capital Advisors
-Process: signed NDA before the CIM.
 
-Outside Book 4 is a oilfield services crew operator in the Ohio Valley.
-Founded 2002. Headcount 86.
-Customers: retail guests or commodity buyers.
-Repeat pattern: unit sales or commodity offtake.
-LTM revenue 2.1.
-Claimed cash flow 0.6.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Oilfield hot-oiling and tank-truck crew.
+
+BUSINESS OVERVIEW
+Bitumen Field Services 4. Bitumen Field Services runs hot oilers and vac trucks for producing wells. Demand follows the basin, not a clinic or aftermarket crib.
+
+INVESTMENT HIGHLIGHTS
+- The sector is named in the overview.
+- The company is coherent and cash-flowing on claimed figures.
+- Further files after NDA.
+- NDA still gates the CIM.
+- Figures are claimed.
+
+CUSTOMER PROFILE
+Oil and gas operators.
+
+FINANCIAL SNAPSHOT
+LTM revenue 5.4. LTM cash flow 1.06.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Process is NDA then CIM.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

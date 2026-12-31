@@ -1,14 +1,30 @@
-ARRIVAL train-042
+PROJECT GROUSE-TRAIN-042
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: buyer forward
 Sender: Redcedar Desk
-Process: signed NDA before the CIM.
 
-Westmere Offer 18 is a staffing marketplace operator in the Ohio Valley.
-Founded 2000. Headcount 54.
-Customers: gig workers and client firms.
-Repeat pattern: no repeating customer base.
-LTM revenue 3.7.
-LTM adjusted EBITDA 0.9.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Staffing marketplace matching gig workers to client firms.
+
+BUSINESS OVERVIEW
+Gilder Staffing Exchange 18. Gilder Staffing Exchange posts shifts and takes a spread. Workers are not employees of a repeating service contract. Client firms churn. This arrival is unit 18 of a shopped broker package.
+
+INVESTMENT HIGHLIGHTS
+- The operating model is the screen, not the asking figure.
+- No repeating B2B replenishment or clinic recall is claimed.
+- Owner involvement is high.
+- Transition support is limited.
+- Figures on the page are claimed.
+
+CUSTOMER PROFILE
+Gig workers and client firms. No repeating customer base.
+
+FINANCIAL SNAPSHOT
+LTM revenue 3.1. LTM cash flow 0.28.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale. Reason stated as retirement or burnout.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

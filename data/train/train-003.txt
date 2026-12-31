@@ -1,14 +1,30 @@
-ARRIVAL train-003
+PROJECT DUNLIN-TRAIN-003
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: broker package
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Redcedar Works 3 is a specialty manufacturing and aftermarket parts operator in the Front Range.
-Founded 1991. Headcount 15.
-Customers: industrial plants and equipment dealers.
-Repeat pattern: customers return for replacement parts and scheduled rebuilds.
-LTM revenue 4.4.
-LTM adjusted EBITDA 1.0.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Forty-year industrial component distributor with a repair bench in the Midwest.
+
+BUSINESS OVERVIEW
+Brantley MRO Supply distributes motion and fluid-power components and runs a repair bench for the same installed base. Design help and training sit next to the counter. Plants that buy a pump later send it back for rebuild.
+
+INVESTMENT HIGHLIGHTS
+- Repair and rebuild tickets follow the original parts sale.
+- Management bench stays. Owner is the only planned departure.
+- Largest account was 11 percent of LTM revenue.
+- Testing fixtures transfer with the shop.
+- Route coverage is regional and already staffed.
+
+CUSTOMER PROFILE
+Customers are maintenance departments at process plants. Repeat purchase is the parts-plus-repair loop.
+
+FINANCIAL SNAPSHOT
+LTM revenue 7.1. Prior-year revenue 7.5. LTM cash flow 0.56. Prior-year cash flow 0.68.
 Figures on this page are claimed.
+
+TRANSACTION
+Share sale. President retiring. Named managers remain.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.

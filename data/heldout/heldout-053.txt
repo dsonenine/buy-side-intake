@@ -1,12 +1,30 @@
-ARRIVAL heldout-053
+PROJECT FALLOW-HELDOUT-053
+STRICTLY PRIVATE AND CONFIDENTIAL
 Channel: direct intake
 Sender: Harborline Brokers
-Process: signed NDA before the CIM.
 
-Hard Slice 7 is a dental clinic operator in the Piedmont.
-Founded 2011. Headcount 65.
-Customers: local patients.
-Repeat pattern: recall visits.
-Reason for sale: founder retirement.
-Contact path: NDA request to the listing sender.
+HEADLINE
+Veterinary arrival with payer mix omitted.
+
+BUSINESS OVERVIEW
+Quiet Harbor Vet describes wellness visits and collections. Payer mix is not printed.
+
+INVESTMENT HIGHLIGHTS
+- Wellness visits are described.
+- Collections claimed.
+- NDA still applies.
+- Payer mix is not printed.
+- Further files after NDA.
+
+CUSTOMER PROFILE
+Companion-animal clients. Payer mix omitted.
+
+FINANCIAL SNAPSHOT
+LTM collections 1.0.
 Figures on this page are claimed.
+
+TRANSACTION
+Owner sale.
+
+PROCESS
+Signed NDA before the CIM. Contact the listing sender.
