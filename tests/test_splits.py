@@ -6,8 +6,8 @@ ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_split_counts() -> None:
-    train = list((ROOT / "data" / "train").glob("*.txt"))
-    heldout = list((ROOT / "data" / "heldout").glob("*.txt"))
+    train = list((ROOT / "data" / "train").glob("train-[0-9][0-9][0-9].txt"))
+    heldout = list((ROOT / "data" / "heldout").glob("heldout-[0-9][0-9][0-9].txt"))
     assert len(train) == 80
     assert len(heldout) == 64
     index = json.loads((ROOT / "data" / "index.json").read_text(encoding="utf-8"))
@@ -23,7 +23,7 @@ def test_teasers_are_blind_profiles_and_unique() -> None:
     texts = []
     companies = []
     for split in ("train", "heldout"):
-        for path in sorted((ROOT / "data" / split).glob(f"{split}-*.txt")):
+        for path in sorted((ROOT / "data" / split).glob(f"{split}-[0-9][0-9][0-9].txt")):
             text = path.read_text(encoding="utf-8")
             texts.append(text)
             assert "HEADLINE" in text
@@ -42,7 +42,9 @@ def test_teasers_are_blind_profiles_and_unique() -> None:
 
 
 def test_heldout_mix() -> None:
-    labels = list((ROOT / "src/buy_side_intake/private/labels/heldout").glob("*.json"))
+    labels = list(
+        (ROOT / "src/buy_side_intake/private/labels/heldout").glob("heldout-[0-9][0-9][0-9].json")
+    )
     if not labels:
         return
     result = subprocess.run(
@@ -88,6 +90,35 @@ def test_heldout_labels_are_not_tracked() -> None:
         text=True,
     )
     assert tracked.stdout.strip() == ""
+
+
+def test_dataset_is_v2_only() -> None:
+    result = subprocess.run(
+        ["uv", "run", "python", "scripts/check_dataset_v2.py"],
+        cwd=ROOT,
+        check=False,
+        capture_output=True,
+        text=True,
+    )
+    assert result.returncode == 0, result.stdout + result.stderr
+
+
+def test_noncanonical_teaser_fails_v2_gate(tmp_path: Path) -> None:
+    planted = ROOT / "data" / "train" / "train-001 2.txt"
+    planted.write_text(
+        "ARRIVAL train-001\nRedcedar Works 1 is a specialty manufacturing operator.\n"
+    )
+    try:
+        result = subprocess.run(
+            ["uv", "run", "python", "scripts/check_dataset_v2.py"],
+            cwd=ROOT,
+            check=False,
+            capture_output=True,
+            text=True,
+        )
+        assert result.returncode != 0
+    finally:
+        planted.unlink(missing_ok=True)
 
 
 def test_dataset_seal_holds() -> None:

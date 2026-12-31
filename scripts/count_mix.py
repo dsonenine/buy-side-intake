@@ -17,7 +17,7 @@ MINIMA = {
 
 
 def main() -> int:
-    files = sorted(LABELS.glob("*.json"))
+    files = sorted(LABELS.glob("heldout-[0-9][0-9][0-9].json"))
     if not files:
         print("heldout labels absent; mix check skipped")
         return 0

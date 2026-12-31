@@ -17,3 +17,5 @@ secrets/
 dist/
 .uv/
 src/buy_side_intake/private/labels/heldout/*.json
+* [0-9].*
+* [0-9]
